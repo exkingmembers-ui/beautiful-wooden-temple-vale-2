@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beautiful Wooden Temple Vale – Handcrafted Wooden Mandir & Decor</title>
+<style>
+:root{--bg:#fbf6ef;--card:#fff;--tx:#2b1d12;--mu:#7a6552;--ac:#a4521d;--ac2:#7d3c12;--bd:#eadccb;--sh:rgba(80,45,15,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a130d;--card:#261c14;--tx:#f3e8da;--mu:#b9a58f;--ac:#e08a4a;--ac2:#f0a46c;--bd:#3a2c20;--sh:rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a130d;--card:#261c14;--tx:#f3e8da;--mu:#b9a58f;--ac:#e08a4a;--ac2:#f0a46c;--bd:#3a2c20;--sh:rgba(0,0,0,.4);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:17px;font-weight:700;color:var(--ac)}
+.search{flex:1;min-width:160px;padding:10px 14px;border:1px solid var(--bd);border-radius:24px;background:var(--card);color:var(--tx);font-size:15px}
+.cartbtn{background:var(--ac);color:#fff;border:0;border-radius:24px;padding:10px 16px;font-size:15px;cursor:pointer}
+.hero{padding:36px 16px;text-align:center;background:linear-gradient(135deg,#a4521d,#5c2a0a);color:#fff}
+.hero h1{margin:0 0 8px;font-family:Georgia,serif;font-size:clamp(24px,5vw,38px)}
+.hero p{margin:0;opacity:.9}
+.bar{display:flex;gap:8px;overflow-x:auto;padding:14px 16px;align-items:center}
+.chip{white-space:nowrap;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+.chip.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+select{padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;padding:0 16px 24px;max-width:1200px;margin:auto}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;box-shadow:0 2px 8px var(--sh);display:flex;flex-direction:column}
+.img{height:180px;display:flex;align-items:center;justify-content:center;font-size:54px}
+.info{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.nm{font-weight:600;font-size:14px;line-height:1.3}
+.ds{font-size:12px;color:var(--mu);flex:1}
+.pr{font-weight:700;color:var(--ac2);font-size:16px}
+.add{margin-top:6px;border:1px solid var(--ac);background:transparent;color:var(--ac);padding:8px;border-radius:10px;cursor:pointer;font-size:14px}
+.add:hover{background:var(--ac);color:#fff}
+.perks{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:20px 16px;color:var(--mu);font-size:14px;border-top:1px solid var(--bd)}
+footer{text-align:center;padding:20px;color:var(--mu);font-size:13px}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(380px,100%);background:var(--card);box-shadow:-4px 0 20px var(--sh);transform:translateX(105%);transition:transform .25s;z-index:20;display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+#drawer.open{transform:none}
+.dh{padding:14px 16px;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;font-weight:700}
+#items{flex:1;overflow:auto;padding:8px 16px}
+.row{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.row .n{flex:1}
+.q{display:flex;gap:6px;align-items:center}
+.q button{width:26px;height:26px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+.df{padding:14px 16px;border-top:1px solid var(--bd);display:flex;flex-direction:column;gap:8px}
+.df input{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:14px}
+.wa{background:#25a244;color:#fff;border:0;border-radius:12px;padding:12px;font-size:16px;cursor:pointer}
+.x{background:none;border:0;color:var(--tx);font-size:20px;cursor:pointer}
+nav{display:flex;gap:14px;font-size:14px;flex-wrap:wrap}nav a{color:var(--mu);text-decoration:none;padding:4px 2px;border-bottom:2px solid transparent}nav a.on,nav a:hover{color:var(--ac);border-bottom-color:var(--ac)}.logo{text-decoration:none}
+.pg{max-width:820px;margin:auto;padding:28px 16px}.pg h2{font-family:Georgia,serif;color:var(--ac2);margin-top:0}.pg p,.pg li{line-height:1.7}.pg a{color:var(--ac)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:14px 0}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:640px){.pd{grid-template-columns:1fr}}
+.big{height:380px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:120px}
+.pg input,.pg textarea{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;margin:6px 0}
+.btn{display:inline-block;background:var(--ac);color:#fff!important;border:0;border-radius:12px;padding:12px 18px;font-size:15px;cursor:pointer;text-decoration:none;margin:4px 6px 4px 0}.btn.g{background:#25a244}
+footer a{color:var(--mu);margin:0 8px}.nm{color:var(--tx);text-decoration:none}.img{cursor:pointer}
+
+.sw{flex:1;min-width:150px;position:relative}.sw .search{width:100%}
+.sg{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--card);border:1px solid var(--bd);border-radius:12px;box-shadow:0 8px 20px var(--sh);z-index:30;display:none;overflow:hidden}
+.si{padding:10px 14px;cursor:pointer;font-size:14px}.si:hover{background:var(--bg)}
+#lang{margin-left:0}
+.bl{position:fixed;left:0;top:0;z-index:15;display:none;will-change:transform}
+.bl .in{animation:sw 3s ease-in-out infinite;transform-origin:50% 40%}
+@keyframes sw{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.bl .b{position:relative;width:62px;height:74px;border-radius:50% 50% 48% 48%/58% 58% 42% 42%;background:radial-gradient(circle at 32% 26%,#ffd6c8 0,#ff7a59 38%,#d93a16 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;box-shadow:inset -6px -8px 14px rgba(0,0,0,.22),0 6px 12px var(--sh);user-select:none;-webkit-user-select:none}
+.bl .b:before{content:"";position:absolute;top:10px;left:12px;width:14px;height:22px;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(20deg)}
+.bl .b:after{content:"";position:absolute;bottom:-6px;left:50%;margin-left:-5px;border:5px solid transparent;border-bottom:8px solid #c4300f;border-top:0}
+.bl .b span{font-size:22px;line-height:1}
+.bl .b small{font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-top:2px}
+.bl .s{display:block;margin:6px auto 0;color:var(--mu)}
+.bl .xb{position:absolute;top:-6px;right:-8px;width:20px;height:20px;border-radius:50%;border:0;background:var(--card);color:var(--tx);cursor:pointer;box-shadow:0 2px 6px var(--sh);font-size:10px;line-height:1;padding:0;z-index:2}
+.bl.pop .in{animation:pp .3s ease-out forwards}
+@keyframes pp{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1.7);opacity:0}}
+.cf{position:fixed;z-index:16;pointer-events:none;font-size:15px;animation:cf .85s ease-out forwards}
+@keyframes cf{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.4) rotate(var(--r));opacity:0}}
+@media (prefers-reduced-motion:reduce){.bl .in{animation:none}}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:30;align-items:center;justify-content:center;padding:16px}
+.oc{background:var(--card);color:var(--tx);border-radius:16px;padding:22px;max-width:360px;width:100%;position:relative}
+.oc .x2{position:absolute;top:8px;right:10px;background:none;border:0;font-size:20px;color:var(--tx);cursor:pointer}
+.oc ul{padding-left:18px;line-height:1.9}
+.hero2{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 20px;background:linear-gradient(135deg,#a4521d,#5c2a0a);color:#fff;flex-wrap:wrap}
+.ht{flex:1;min-width:240px;max-width:620px}.ht h1{font-family:Georgia,serif;font-size:clamp(24px,5vw,38px);margin:0 0 8px}.ht p{margin:0 0 16px;opacity:.92}
+.hi{width:230px;height:270px;border-radius:18px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hero2 .btn:not(.hl){background:#fff;color:#7d3c12!important}
+.blk{max-width:1200px;margin:auto;padding:18px 16px 4px}.blk h2{font-family:Georgia,serif;color:var(--ac2);margin:0 0 12px}.blk p{line-height:1.6}
+.sl{position:relative}.tr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.tr::-webkit-scrollbar{display:none}
+.tc{flex:0 0 170px;scroll-snap-align:start;background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;box-shadow:0 2px 8px var(--sh);text-decoration:none;color:inherit;display:block}
+.tc .img{position:relative;height:160px}.tc .info{padding:10px}.tc .nm{font-size:13px;font-weight:600;line-height:1.3;display:block;height:34px;overflow:hidden}
+.bdg{position:absolute;top:6px;left:6px;background:#e8451e;color:#fff;font-size:10px;font-weight:700;border-radius:8px;padding:2px 7px}
+.ar{position:absolute;top:38%;width:34px;height:34px;border-radius:50%;border:0;background:var(--card);color:var(--tx);box-shadow:0 2px 8px var(--sh);cursor:pointer;font-size:20px;z-index:2;padding:0}.ar.l{left:-6px}.ar.r{right:-6px}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.fg .tc{flex:none}
+.cp{border-radius:18px;padding:20px;background:linear-gradient(135deg,#fff3e6,#ffe0c7);border:2px solid #ff7a59;display:flex;gap:18px;flex-wrap:wrap;align-items:center;animation:glow 2.4s infinite;color:#2b1d12}
+.cp h2{font-family:Georgia,serif;margin:0 0 8px;color:#7d3c12}.cp p{margin:0 0 10px;line-height:1.6;color:#2b1d12}
+.cpt{flex:1;min-width:240px}.cpi{display:flex;gap:8px;flex:none}.cpi div{width:84px;height:84px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.stp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0 14px}.stp div{background:rgba(255,255,255,.8);border-radius:10px;padding:8px 10px;font-size:13px;color:#2b1d12}
+.spk{display:inline-block;background:#e8451e;color:#fff;font-size:11px;font-weight:800;border-radius:10px;padding:2px 9px;margin-bottom:8px}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(232,69,30,.35)}50%{box-shadow:0 0 0 8px rgba(232,69,30,0)}}
+nav a.hl,.btn.hl{background:linear-gradient(90deg,#ff7a59,#e8451e)!important;color:#fff!important;border-radius:20px;border-bottom:0!important;animation:glow 2.4s infinite}nav a.hl{padding:4px 12px!important}
+.bn{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;flex-wrap:wrap}.bi{width:260px;max-width:100%;height:170px;flex:none}.bt{padding:16px;flex:1;min-width:220px}
+.tag{border-radius:10px;padding:8px 12px;margin:8px 0;font-size:14px;background:#fff3e0;color:#7d3c12;border:1px solid #f2d3a8}.tag.red{background:#fde4e2;color:#8c1d14;border-color:#f2b8b3}.tag.ok{background:#e3f4e6;color:#1b5e20;border-color:#b8dfbf}.tag a{color:inherit!important;text-decoration:underline}
+.sm{font-size:12px;color:var(--mu);margin:0 0 8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:12px 0}.gi .gp{height:150px;border-radius:12px;border:1px solid var(--bd)}.gi small{display:block;text-align:center;color:var(--mu);margin-top:4px}
+.th{width:48px;height:48px;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:22px;border:1px solid var(--bd)}
+#cpv{display:none;width:100px;height:100px;border-radius:12px;margin:6px 0;border:1px solid var(--bd)}
+.pg select{width:100%;margin-left:0;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);margin:6px 0}
+@media (prefers-reduced-motion:reduce){.cp,nav a.hl,.btn.hl{animation:none}}
+.lead2{font-size:12px!important;opacity:.8;margin:0 0 12px!important}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}.vc b{display:block;margin-top:6px;font-size:14px}
+.vf{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}.vf iframe,.vf video{width:100%;height:100%;border:0;display:block}
+.vf.ph{background:linear-gradient(135deg,#a4521d,#5c2a0a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:42px}
+.bg3{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.bc{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 8px var(--sh)}
+.bp{height:150px}.big3{height:240px;border-radius:14px;margin:10px 0}.bq{padding:12px;display:flex;flex-direction:column;gap:4px}.bq small{color:var(--mu)}.bq span{font-size:13px;color:var(--mu)}
+.row2{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}.btn.s2{padding:6px 12px;font-size:13px;background:var(--card);color:var(--ac)!important;border:1px solid var(--ac)}
+.ct{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}.ct td,.ct th{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:left}
+.win{color:#1b7a2f;font-weight:700}.lose{color:#b3261e;font-weight:700}
+#vb{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:14;border:0;border-radius:28px;background:linear-gradient(135deg,#2b6cb0,#1a3f73);color:#fff;padding:12px 16px;font-size:15px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+#vp{position:fixed;right:14px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:19;width:min(340px,calc(100vw - 28px));height:min(70vh,470px);background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden}
+#vp .vh{background:#1a3f73;color:#fff;padding:10px 12px;display:flex;align-items:center;gap:8px}#vp .vh b{flex:1}#vp .vh button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer;padding:2px 6px}
+#vl{flex:1;overflow:auto;padding:10px;display:flex;flex-direction:column;gap:8px}.vm{max-width:88%;padding:8px 11px;border-radius:12px;font-size:14px;line-height:1.45}.vm.b{background:var(--bg);border:1px solid var(--bd);align-self:flex-start}.vm.u{background:#1a3f73;color:#fff;align-self:flex-end}
+#vq{display:flex;gap:6px;flex-wrap:wrap;padding:0 10px 8px}#vq .chip{font-size:12px;padding:5px 10px}
+#vi{display:flex;gap:6px;padding:8px;border-top:1px solid var(--bd)}#vi input{flex:1;padding:9px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;min-width:0}#vi button{border:0;border-radius:10px;background:#1a3f73;color:#fff;padding:0 12px;cursor:pointer;font-size:16px}#vi button.on{background:#e8451e;animation:glow 1s infinite}
+.df{max-height:64vh;overflow:auto}.df select{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:14px;margin:0}
+.df textarea{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;font-size:14px;resize:vertical}
+.cr{display:flex;gap:6px}.cr select{flex:1}.df .bad{border-color:#b3261e}.df small{line-height:1.4}
+.sndb{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:18px;padding:0;flex:none}.sndb.on{background:var(--ac);color:#fff;animation:glow 2.4s infinite}
+#sndh{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));right:12px;z-index:25;background:#2b1d12;color:#fff;font-size:13px;padding:8px 12px;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.3);cursor:pointer;max-width:240px}
+
+:root{--hbg:rgba(251,246,239,.93);--gold:#c9962b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hbg:rgba(26,19,13,.93)}}
+:root[data-theme="dark"]{--hbg:rgba(26,19,13,.93)}
+header{background:var(--hbg);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px)}
+.logo{background:linear-gradient(90deg,#a4521d,#c9962b);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+#topbar{background:#4a1f08;color:#ffe9c7;text-align:center;font-size:13px;padding:7px 12px;cursor:pointer;min-height:32px}
+.hero2{background:radial-gradient(circle at 88% 15%,rgba(255,196,90,.32),transparent 42%),radial-gradient(circle at 5% 90%,rgba(255,120,60,.18),transparent 40%),linear-gradient(135deg,#8a3d12,#3f1a07);border-bottom:4px solid var(--gold);padding:34px 20px}
+.hi{border:4px solid rgba(255,255,255,.9);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.blk h2:after{content:"";display:block;width:60px;height:3px;margin-top:7px;border-radius:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+.card,.tc,.bc{transition:transform .2s,box-shadow .2s}.card:hover,.tc:hover,.bc:hover{transform:translateY(-3px);box-shadow:0 12px 24px var(--sh)}
+.card{border-radius:16px}.btn{border-radius:22px;font-weight:600}
+.acts{display:flex;flex-direction:column;gap:6px;margin-top:6px}.acts button{margin:0;border-radius:20px;padding:9px 8px;font-size:13px;font-weight:600;cursor:pointer}
+.buy{border:0;background:linear-gradient(90deg,#ff7a59,#e8451e);color:#fff}.buy:hover{filter:brightness(1.07)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:6px}
+.why div{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 10px;text-align:center;display:flex;flex-direction:column;gap:3px;box-shadow:0 2px 8px var(--sh)}
+.why span{font-size:28px}.why small{color:var(--mu);font-size:12px}
+.big{height:auto;aspect-ratio:var(--ar,4/5);max-height:78vh;width:100%}
+.ft{background:#2b160a;color:#e9d6bd;padding:30px 20px 18px;margin-top:20px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px;text-align:left}
+@media(max-width:700px){.ft{grid-template-columns:1fr 1fr}}
+.ft .fc{display:flex;flex-direction:column;gap:7px;font-size:14px}.ft .fc b{color:#ffd58a;font-size:15px}.ft a{color:#e9d6bd;margin:0;text-decoration:none}.ft a:hover{color:#fff;text-decoration:underline}.ft p{margin:0;opacity:.85}
+.ft .cp2{grid-column:1/-1;border-top:1px solid #4a3220;padding-top:12px;font-size:12px;opacity:.75;text-align:center}
+.vc.sh .vf{aspect-ratio:9/16}.vc.sh{max-width:260px}
+.lpc{max-width:380px;text-align:center}.lpc input,.lpc select{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:14px;margin:6px 0 0}
+.lpc .cr{display:flex;gap:6px}.lpc .cr select{flex:1;margin:6px 0 0}.lpc ul{text-align:left;margin:8px 0}.lpc .lph{font-size:46px}.lpc .bad{border-color:#b3261e}.lpc .btn{width:100%;margin:12px 0 6px;padding:12px}
+
+/* ---- theme v6: heritage maroon + gold (Exotic India style) ---- */
+:root{--bg:#fffdf9;--card:#fff;--tx:#2a1a12;--mu:#76675b;--ac:#8a1c1c;--ac2:#6b1414;--bd:#e9dcc8;--sh:rgba(60,25,10,.10);--hbg:#fff;--gold:#b8892b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17100c;--card:#231813;--tx:#f4e8da;--mu:#bba68f;--ac:#e0705a;--ac2:#f09a85;--bd:#3a2a20;--hbg:#1d1410;--sh:rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#17100c;--card:#231813;--tx:#f4e8da;--mu:#bba68f;--ac:#e0705a;--ac2:#f09a85;--bd:#3a2a20;--hbg:#1d1410;--sh:rgba(0,0,0,.4)}
+#topbar{background:#5a1010;color:#f6d9a0;letter-spacing:.3px}
+header{background:var(--hbg);border-bottom:1px solid var(--bd);padding:10px 20px;gap:14px;backdrop-filter:none;-webkit-backdrop-filter:none}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:21px;background:none;color:var(--ac);-webkit-text-fill-color:currentColor;letter-spacing:.2px}
+.search{border-radius:4px;background:var(--bg)}.cartbtn{border-radius:4px;background:var(--ac)}
+#cn{background:#8a1c1c;display:flex;gap:2px;overflow-x:auto;white-space:nowrap;padding:0 14px;scrollbar-width:none}#cn::-webkit-scrollbar{display:none}
+#cn a{color:#fff;text-decoration:none;font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;padding:12px 12px;border-bottom:3px solid transparent;flex:none;font-weight:600}
+#cn a:hover,#cn a.on{border-bottom-color:#f1c35b;color:#ffe3a0}
+#cn a.hl{background:linear-gradient(90deg,#d9a53a,#b8861f)!important;color:#2e1405!important;border-radius:3px;margin:7px 8px;padding:5px 12px;border-bottom:0!important;animation:none}
+.hero2{background:radial-gradient(circle at 90% 10%,rgba(241,195,91,.30),transparent 45%),linear-gradient(135deg,#6e1212,#3a0b0b);border-bottom:4px solid var(--gold)}
+.ht h1{font-family:Georgia,serif}.hero2 .btn:not(.hl){background:#fff;color:#6e1212!important;border-radius:3px}
+.hi{border-radius:6px;border:3px solid var(--gold)}
+.btn{border-radius:3px}.btn.hl{background:linear-gradient(90deg,#d9a53a,#b8861f)!important;color:#2e1405!important;animation:none}
+.blk h2{font-family:Georgia,serif;text-align:center;font-size:24px;color:var(--ac2)}
+.blk h2:after{margin:8px auto 0;width:90px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card,.tc,.bc{border-radius:4px;box-shadow:none;border:1px solid var(--bd)}
+.card:hover,.tc:hover,.bc:hover{box-shadow:0 8px 22px var(--sh);transform:none;border-color:var(--gold)}
+.nm{font-family:Georgia,serif}.pr{color:var(--ac)}.pr small{font-size:11px;font-weight:400;color:var(--mu)}
+.add{border:1px solid var(--ac);color:var(--ac);border-radius:3px;background:transparent}.add:hover{background:var(--ac);color:#fff}
+.buy{background:var(--ac);color:#fff;border-radius:3px}.chip{border-radius:3px}.chip.on{background:var(--ac);border-color:var(--ac)}
+.why{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.why div{border-radius:4px;box-shadow:none}
+.cp{border-radius:6px;border:2px solid var(--gold);background:linear-gradient(135deg,#fff7e6,#fbe7c2)}.cp h2{color:#6e1212;text-align:left}.cp h2:after{margin-left:0}
+.pg h2{font-family:Georgia,serif;color:var(--ac2)}.ft{background:#3a0b0b}.sndb.on{background:var(--ac)}
+.optb{margin:10px 0}.optb .og{display:grid;grid-template-columns:64px 1fr;gap:8px;align-items:center;margin:8px 0}.optb select,.optb textarea{width:100%;padding:9px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--tx);font:inherit;margin:0}.optb label{font-size:13px}
+.opt{color:var(--mu)}.card .img{position:relative}
+/* realistic balloon */
+.bl .in{filter:drop-shadow(0 10px 8px rgba(0,0,0,.22))}
+.bl .b{width:70px;height:92px;background:none;box-shadow:none;border-radius:0;display:block;padding:0}
+.bl .b:before,.bl .b:after{content:none}
+.bl .bsv{position:absolute;left:0;top:0;width:70px;height:92px;animation:sq 3.4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sq{0%,100%{transform:scale(1,1)}50%{transform:scale(1.035,.97)}}
+.bl .tx{position:absolute;left:0;right:0;top:24px;display:flex;flex-direction:column;align-items:center;gap:2px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5);pointer-events:none}
+.bl .tx span{font-size:20px;line-height:1}.bl .tx small{font-size:9.5px;font-weight:800;text-transform:none;letter-spacing:.2px}
+@media (prefers-reduced-motion:reduce){.bl .bsv{animation:none}}
+</style>
+<style id="phv">:root{--ph1:url('/photos/mandir1.jpg');--ph2:url('/photos/mandir2.jpg')}</style>
+</head>
+<body>
+<div id="topbar" title="Offers"></div>
+<header>
+  <a class="logo" href="#home">🛕 Beautiful Wooden Temple Vale</a>
+  <div class="sw"><input class="search" id="s" placeholder="Mandir, diya, chowki search karein…" autocomplete="off"><div class="sg" id="sg" data-nt="1"></div></div>
+  <button class="cartbtn" id="cb">🛒 <span>Cart</span> (<span id="cc">0</span>)</button>
+  <select id="lang" data-nt="1" aria-label="Language"><option value="hl">Hinglish</option><option value="en">English</option><option value="hi">हिन्दी</option></select><button class="sndb" id="snd" data-nt="1" aria-label="Pavitra dhwani" title="Pavitra dhwani">🔔</button>
+</header>
+<nav id="cn"></nav>
+<div id="sndh" style="display:none">🔔 Pavitra dhwani sunne ke liye dabayein</div>
+<div id="v-home"><div id="hb"></div>
+<div class="bar" id="chips"></div>
+<div id="note" data-nt="1" style="max-width:1200px;margin:auto;padding:0 16px 10px;font-size:14px;color:var(--mu)"></div><div class="grid" id="g"></div><div id="more" data-nt="1" style="text-align:center;padding:0 16px 14px"></div><div id="rel" data-nt="1" style="max-width:1200px;margin:auto;padding:4px 16px 28px"></div>
+<div class="perks"><span>🚚 Poore India me delivery</span><span>🪵 100% real wood</span><span>💬 WhatsApp par order</span><span>🎁 Gift packing</span></div>
+</div>
+<div id="v-product" style="display:none"></div>
+<div id="v-custom" style="display:none"></div><div id="v-compare" style="display:none"></div><div id="v-videos" style="display:none"></div><div id="v-blog" style="display:none"></div><div id="v-terms" style="display:none"></div>
+<div id="v-about" style="display:none"><div class="pg"><h2>Hamare baare me</h2><p>Beautiful Wooden Temple Vale me hum haath se lakdi ke mandir, pooja ka saaman, decor aur gifts order par banate hain. Hamara focus sundar design, mazboot lakdi aur sahi daam par hai.</p><p>Har product sheesham, teak, aam ya neem jaisi lakdi me aata hai, aur hum chahte hain ki aapke ghar ka pooja kona shaant aur khoobsurat dikhe.</p><div class="box"><b>Hum kya dete hain</b><ul><li>Ghar ke liye alag alag size ke mandir</li><li>Custom size aur custom naam wale orders</li><li>Gifting ke liye khaas packing</li></ul></div><a class="btn" href="#home">Products dekhein</a></div></div>
+<div id="v-shipping" style="display:none"><div class="pg"><h2>Shipping, Payment aur Return</h2><div class="box"><b>🚚 Delivery</b><p>Poore India me delivery. Order par bane products ka banne aur delivery ka samay size aur design ke hisaab se alag hota hai, ye order confirm karte waqt bataya jata hai.</p></div><div class="box"><b>💳 Payment</b><p>Order WhatsApp par confirm hota hai. Payment UPI ya bank transfer se hota hai.</p></div><div class="box"><b>↩️ Return aur nuksaan</b><p>Agar product tootkar ya kharab halat me pahunche, to delivery ke 48 ghante ke andar photo/video WhatsApp par bhejein. Hum replacement ya refund denge.</p></div><div class="box"><b>🛠️ Custom orders</b><p>Apni pasand ka size ya design chahiye? WhatsApp par bataiye, hum quote bhejenge.</p></div></div></div>
+<div id="v-faq" style="display:none"><div class="pg"><h2>Aksar puchhe jaane wale sawal</h2><details><summary>Kaunsi lakdi use hoti hai?</summary><p>Sheesham, teak, aam (mango) aur neem. Product ke description me wood ka naam likha hota hai.</p></details><details><summary>Order kaise karein?</summary><p>Products cart me daalein, naam aur address bharein, aur WhatsApp par order bhej dein. Hum confirm karke payment details bhejenge.</p></details><details><summary>Mandir ka sahi size kaise chunein?</summary><p>12 inch chhoti jagah ya shelf ke liye, 18 se 24 inch aam ghar ke liye, aur 30 se 36 inch bade pooja kone ke liye theek rehta hai.</p></details><details><summary>Kya mandir khud lagana padta hai?</summary><p>Kuch bade mandir parts me aate hain. Unke saath assembly guide jaati hai.</p></details><details><summary>Kya custom design mil sakta hai?</summary><p>Haan, WhatsApp par size aur design bataiye.</p></details></div></div>
+<div id="v-contact" style="display:none"><div class="pg"><h2>Hamse sampark karein</h2><p>📍 Indore, Madhya Pradesh</p><a class="btn g" id="cwa" target="_blank">💬 WhatsApp par baat karein</a><div class="box"><b>Sandesh bhejein</b><input id="cn" placeholder="Aapka naam"><textarea id="cm" rows="4" placeholder="Aapka sawal ya custom order ki jaankari"></textarea><button class="btn" id="cs">WhatsApp par bhejein</button></div></div></div>
+<footer class="ft"><div class="fc"><b>🛕 Beautiful Wooden Temple Vale</b><p>Haath se bane lakdi ke mandir, pooja ka saaman aur gifts.</p><p>📍 Indore, Madhya Pradesh</p></div>
+<div class="fc"><b>Jaldi links</b><a href="#home">Home</a><a href="#custom">Custom</a><a href="#compare">Compare</a><a href="#videos">Videos</a><a href="#blog">Blog</a></div>
+<div class="fc"><b>Madad</b><a href="#shipping">Shipping</a><a href="#faq">FAQ</a><a href="#terms">T&amp;C</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="fc"><b>Follow karein</b><a id="ytl" href="https://www.youtube.com/@WoodenArtOMVJS" target="_blank" rel="noopener">▶ YouTube</a></div>
+<div class="cp2">© Beautiful Wooden Temple Vale · Indore, Madhya Pradesh</div></footer>
+
+<div class="bl" id="bl"><button class="xb" id="blx" aria-label="Close">✕</button><div class="in"><div class="b" id="bb"><svg class="bsv" viewBox="0 0 100 132"><defs><radialGradient id="rg1" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#ff9d8f"/><stop offset=".38" stop-color="#ee3524"/><stop offset=".85" stop-color="#a1180c"/><stop offset="1" stop-color="#7a0e06"/></radialGradient><filter id="bl1"><feGaussianBlur stdDeviation="2.2"/></filter></defs><path d="M50 3C22 3 4 29 4 58c0 31 22 55 44 62h4c22-7 44-31 44-62C96 29 78 3 50 3Z" fill="url(#rg1)"/><path d="M44 120h12l-6 9z" fill="#8f1409"/><ellipse cx="31" cy="30" rx="8" ry="17" fill="#fff" opacity=".7" transform="rotate(24 31 30)" filter="url(#bl1)"/><path d="M17 66Q22 94 46 108" fill="none" stroke="#fff" stroke-width="3" opacity=".22" stroke-linecap="round"/><ellipse cx="70" cy="92" rx="14" ry="9" fill="#5a0a03" opacity=".25" filter="url(#bl1)" transform="rotate(-30 70 92)"/></svg><div class="tx"><span id="bt"></span><small id="bsm"></small></div></div><svg class="s" width="16" height="44" viewBox="0 0 16 44"><path d="M8 0C2 8 14 14 8 22C2 30 14 36 8 44" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6"/></svg></div></div>
+<div class="ov" id="ov" style="display:none"><div class="oc"><button class="x2" id="ovx" aria-label="Close">✕</button><h3 style="margin-top:0">🎉 Aaj ke offers</h3><ul id="ol"></ul><a class="btn g" id="ow" target="_blank">🎁 Offer pao WhatsApp par</a></div></div>
+<button id="vb" aria-label="Virtual guide">🎙️ <span>Baat karein</span></button>
+<div id="vp"><div class="vh"><b>🎙️ <span>Virtual Guide</span></b><button id="vsp" title="Awaaz on/off">🔊</button><button id="vx" aria-label="Close">✕</button></div><div id="vl" data-nt="1"></div><div id="vq" data-nt="1"></div><div id="vi"><input id="vt" placeholder="Yaha likhein ya mic dabayein…"><button id="vmic" title="Bolkar puchhein">🎤</button><button id="vgo" title="Send">➤</button></div></div>
+<div class="ov" id="lp" style="display:none"><div class="oc lpc"><button class="x2" id="lpx" aria-label="Close">✕</button><div class="lph">🎁</div><h3 id="lph3" data-nt="1" style="margin:4px 0"></h3><p id="lpsub" data-nt="1" style="margin:4px 0 0;color:var(--mu);font-size:14px"></p><ul id="lpo"></ul>
+<div class="cr"><select id="lcty"><option value="IN">🇮🇳 India (+91)</option><option value="OT">🌍 Other country</option></select><input id="lccd" placeholder="+code" inputmode="numeric" style="display:none;width:78px"></div>
+<input id="lph" placeholder="Mobile number" inputmode="tel" autocomplete="tel"><small id="lpn" data-nt="1" style="display:block;margin-top:4px;min-height:16px"></small>
+<input id="lnm" placeholder="Aapka naam (optional)" autocomplete="name">
+<button class="btn hl" id="lpg">🎁 Offer paayein</button><small style="color:var(--mu)">Hum aapko WhatsApp par offer bhejenge.</small><a href="#" id="lpw" style="font-size:13px;display:block;margin-top:8px;color:var(--ac)">💬 Number nahi dena? Seedha WhatsApp par baat karein</a></div></div>
+<aside id="drawer">
+  <div class="dh"><span>Aapka Cart</span><button class="x" id="cx">✕</button></div>
+  <div id="items"></div>
+  <div class="df">
+    <b id="tot"></b><small id="cnote" data-nt="1" style="color:var(--mu)"></small>
+    <input id="nm" placeholder="Aapka naam" autocomplete="name">
+    <div class="cr"><select id="cty"><option value="IN">🇮🇳 India (+91)</option><option value="OT">🌍 Other country</option></select><input id="ccd" placeholder="+code" inputmode="numeric" style="display:none;width:78px"></div>
+    <input id="ph" placeholder="Mobile number" inputmode="tel" autocomplete="tel">
+    <small id="phn" data-nt="1"></small>
+    <div class="cr"><input id="ct" placeholder="Shehar (city)" style="flex:1;min-width:0" autocomplete="address-level2"><input id="pn" placeholder="Pincode" inputmode="numeric" style="width:112px" autocomplete="postal-code"></div>
+    <textarea id="ad" rows="2" placeholder="Poora address (ghar ka number, gali, area)" autocomplete="street-address"></textarea>
+    <small id="lerr" data-nt="1"></small>
+    <small style="color:var(--mu)">Order karke aap hamari shartein maante hain. <a href="#terms" onclick="document.getElementById('drawer').classList.remove('open')">T&amp;C padhein</a></small><button class="wa" id="ord">WhatsApp par order karein</button>
+  </div>
+</aside>
+
+<script>
+// ====== SETTINGS: apna WhatsApp number (91 ke saath) yaha daalein ======
+var WA="";
+// ====== PRODUCTS: "naam:price(₹)" format me, yaha edit/add kar sakte hain ======
+var CAT={mandir:["Wooden Mandir","🛕","#c98a52,#8a5224"],pooja:["Pooja Items","🪔","#d9a066,#9c6230"],decor:["Home Decor","🪵","#b9855a,#6f4524"],kitchen:["Kitchen & Serving","🥣","#cf9c6a,#835029"],gifts:["Gifts & Toys","🎁","#d6a374,#8d5a30"],custom:["Custom / Made to Order","🛠️","#c98a52,#6f3f18"]};
+var P=[],BY={};
+var cart={},cat="all",q="",sort="pop";
+try{cart=JSON.parse(localStorage.getItem("lg_cart")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("lg_cart",JSON.stringify(cart))}catch(e){}}
+function art(x){return true}
+function bg(x){return x.img?"url('"+x.img+"') center/contain no-repeat #efe0c8":"var(--ph"+(1+(x.id||0)%2)+") center/contain no-repeat #efe0c8"}
+function em(x){return x.img||art(x)?"":CAT[x.c][1]}
+function $(i){return document.getElementById(i)}
+function chips(){var h='<button class="chip'+(cat==="all"?' on':'')+'" data-c="all">Sab ('+P.length+')</button>';
+ Object.keys(CAT).forEach(function(k){h+='<button class="chip'+(cat===k?' on':'')+'" data-c="'+k+'">'+CAT[k][1]+" "+CAT[k][0]+'</button>'});
+ h+='<select id="so"><option value="pop">Popular</option><option value="lo">Price: kam se zyada</option><option value="hi">Price: zyada se kam</option></select>';
+ $("chips").innerHTML=h;$("so").value=sort;
+ $("so").onchange=function(){sort=this.value;draw()};
+ [].forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.dataset.c;chips();draw()}});}
+function draw(){
+ var sg=q+"|"+cat+"|"+sort;if(sg!==_sg){_sg=sg;SHOWN=24}var R=smart(q),L=P.filter(function(x){return(cat==="all"||x.c===cat)&&R.ok(x)});
+ if(sort==="lo")L.sort(function(a,b){return a.p-b.p});if(sort==="hi")L.sort(function(a,b){return b.p-a.p});
+ $("g").innerHTML=L.length?L.slice(0,SHOWN).map(function(x){var C=CAT[x.c];
+  return '<div class="card"><div class="img" onclick="location.hash=\'product-'+x.id+'\'" style="background:'+bg(x)+'">'+em(x)+(x.madeToOrder?'<span class="bdg">Order par banta hai</span>':'')+'</div><div class="info"><a class="nm" href="#product-'+x.id+'">'+x.n+'</a><div class="ds">'+x.d+'</div><div class="pr">'+price(x)+'</div><div class="acts"><button class="buy" data-i="'+x.id+'">⚡ Abhi order karein</button><button class="add" data-i="'+x.id+'">🛒 Cart me daalein</button></div></div></div>'}).join(""):'<p style="grid-column:1/-1;text-align:center;color:var(--mu)">Koi product nahi mila.</p>';
+ [].forEach.call(document.querySelectorAll(".add"),function(b){b.onclick=function(){add(+b.dataset.i,1);flash(b)}});[].forEach.call(document.querySelectorAll(".buy"),function(b){b.onclick=function(){buyNow(+b.dataset.i)}});extras(R,L);}
+function add(i,n){if(n>0&&typeof chime==="function")chime();cart[i]=(cart[i]||0)+n;if(cart[i]<=0)delete cart[i];save();cartUI()}
+function cartUI(){var h="",t=0,n=0;
+ Object.keys(cart).forEach(function(i){var x=BY[i],k=cart[i];if(!x){delete cart[i];return}t+=x.p*k;n+=k;
+  h+='<div class="row"><span class="th" style="background:'+bg(x)+'">'+em(x)+'</span><span class="n">'+x.n+'<br><small>₹'+x.p+(x.from?'+':'')+'</small>'+(COPT[i]?'<br><small class="opt">'+esc(COPT[i])+'</small>':'')+'</span><span class="q"><button data-i="'+i+'" data-d="-1">−</button>'+k+'<button data-i="'+i+'" data-d="1">+</button></span></div>'});
+ $("items").innerHTML=h||'<p style="color:var(--mu)">Cart khali hai.</p>';
+ $("cc").textContent=n;$("tot").textContent="Total: ₹"+t.toLocaleString("en-IN");$("cnote").textContent=Object.keys(cart).some(function(i){return BY[i]&&BY[i].from})?T("Order par bane products ki final price size aur design ke baad confirm hoti hai.","For made-to-order products, the final price is confirmed after size and design.","ऑर्डर पर बने प्रोडक्ट की अंतिम कीमत साइज़ और डिज़ाइन के बाद तय होती है।"):"";
+ [].forEach.call(document.querySelectorAll(".q button"),function(b){b.onclick=function(){add(+b.dataset.i,+b.dataset.d)}});}
+$("s").oninput=function(){q=this.value;draw();sugg()};
+$("cb").onclick=function(){$("drawer").classList.add("open")};
+$("cx").onclick=function(){$("drawer").classList.remove("open")};
+var VIEWS=["home","about","shipping","faq","contact","product","custom","terms","compare","videos","blog"];
+function prod(i){var x=BY[i];if(!x){location.hash="home";return}var C=CAT[x.c];
+ var rel=P.filter(function(y){return y.c===x.c&&y.id!==x.id}).slice(0,4).map(function(y){return '<a class="card" href="#product-'+y.id+'" style="text-decoration:none;color:inherit"><div class="img" style="background:'+bg(y)+'">'+em(y)+'</div><div class="info"><div class="nm">'+y.n+'</div><div class="pr">₹'+y.p.toLocaleString("en-IN")+'</div></div></a>'}).join("");
+ $("v-product").innerHTML='<div class="pg" style="max-width:1000px"><p><a href="#home">← Sab products</a> · '+C[0]+'</p><div class="pd"><div class="big" style="background:'+bg(x)+'">'+em(x)+'</div><div><h2>'+x.n+'</h2><div class="pr" style="font-size:26px">'+price(x)+'</div>'+(x.from?'<div class="sm">Starting price</div>':'')+'<p>'+x.d+'. Haath se tarasha aur polish kiya hua.</p><ul><li>Category: '+C[0]+'</li><li>Banne aur delivery ka samay order confirm hote waqt bataya jata hai</li><li>Custom size/design available</li></ul>'+tags(x)+optsUI(x)+cmpMini(x)+'<button class="btn hl" id="pb">⚡ Abhi order karein</button><button class="btn" id="pa">🛒 Cart me daalein</button><a class="btn g" target="_blank" href="https://wa.me/'+WA+'?text='+encodeURIComponent("Namaste! Mujhe is product ke baare me puchhna hai: "+x.n)+'">💬 Puchhein</a><a class="btn hl" href="#custom-'+x.id+'">✨ Is jaisa custom banwayein</a></div></div><h3>Aur products</h3><div class="grid" style="padding:0">'+rel+'</div></div>';
+ seoTag(x);$("pa").onclick=function(){saveOpt(x);add(i,1);flash(this)};$("pb").onclick=function(){saveOpt(x);buyNow(i)};var bg0=$("v-product").querySelector(".big");if(bg0){var im=new Image();im.onload=function(){bg0.style.setProperty("--ar",im.naturalWidth+"/"+im.naturalHeight)};im.src=x.img||(x.id%2?"/photos/mandir2.jpg":"/photos/mandir1.jpg")};}
+function route(){var h=location.hash.slice(1)||"home",v=h,pid=0;
+ if(h.indexOf("product-")===0){v="product";pid=+h.slice(8)}
+ if(h.indexOf("custom-")===0){v="custom";pid=+h.slice(7)}
+ if(h.indexOf("blog-")===0){v="blog";pid=+h.slice(5)}
+ if(h.indexOf("compare-")===0){v="compare";pid=+h.slice(8)}
+ if(VIEWS.indexOf(v)<0)v="home";
+ VIEWS.forEach(function(n){$("v-"+n).style.display=n===v?"":"none"});
+ if(v==="product")prod(pid);if(v==="custom")renderCustom(pid);if(v==="terms")renderTerms();if(v!=="product")document.title=(CFG.seo&&CFG.seo.title)||T0;if(v==="blog")renderBlog(pid);if(v==="videos")renderVideos();if(v==="compare")renderCompare(pid);
+ var cur=v==="product"?"home":v;
+ [].forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)});
+ window.scrollTo(0,0);}
+window.addEventListener("hashchange",route);
+$("s").addEventListener("input",function(){if(location.hash&&location.hash!=="#home")location.hash="home"});
+$("cwa").href="https://wa.me/"+WA;
+$("cs").onclick=function(){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Namaste! Main "+$("cn").value+" hu.\n"+$("cm").value),"_blank")};
+
+// ===== SMART SEARCH + LANGUAGE + OFFERS =====
+var BR="Beautiful Wooden Temple Vale",LANG="hl",obs=null;
+try{LANG=localStorage.getItem("lg_lang")||"hl"}catch(e){}
+var OFFERS=["🎁 Pehle order par 10% chhoot","🛕 Mandir par special offer","💬 WhatsApp par offer paayein"];
+var POP=["wooden temple under 5000","wooden temple for home","mandir under 2000","wall mounted mandir","pooja chowki","diya stand","aarti thali","wooden gift box","mini travel mandir","wooden kitchen items","wooden toys","tulsi pot stand"];
+var REL={mandir:["wooden temple under 3000","wall mounted mandir","foldable travel mandir","pooja chowki","diya stand","tulsi pot stand"],pooja:["aarti thali","agarbatti stand","wooden temple under 5000","kumkum box","bell stand"],decor:["wall shelf","photo frame","name plate","lamp shade"],kitchen:["masala dabba","chopping board","thali set","dry fruit box"],gifts:["diwali hamper","rakhi box","chess set","wooden toys"],custom:["custom mandir","name plate","corporate gift","custom chowki"],all:["wooden temple under 5000","mandir for home","pooja items","wooden gifts","home decor"]};
+var STOP={};"for in the a an of with and aur ka ke ki ko se me mein wala wali show find best buy online dikhao chahiye hai to price rate cost under below का के की को में से और चाहिए".split(" ").forEach(function(w){STOP[w]=1});
+var SYN=[["mandir","temple","temples","mandirs","mandar","mandr","mander","devalay","मंदिर","मन्दिर"],["wood","wooden","lakdi","lakadi","lakri","lakad","woden","wud","wod","लकड़ी"],["pooja","puja","poja","पूजा"],["diya","deepak","dia","diyas","दीया","दिया"],["gift","gifts","upahar","gifting","गिफ्ट","उपहार"],["decor","decoration","sajavat","सजावट"],["kitchen","rasoi","रसोई"],["toy","toys","khilona","khilone"],["thali","plate"],["chowki","chauki","stool"]];
+var CN={};SYN.forEach(function(g){g.forEach(function(w){CN[w]=g[0]})});
+var _v=null;
+function T(a,b,c){return LANG==="en"?b:LANG==="hi"?c:a}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function words(s){return s.toLowerCase().split(/[^a-z0-9\u0900-\u097f]+/).filter(Boolean)}
+function canon(w){return CN[w]||w}
+function hay(x){if(!x._h)x._h=words(x.n+" "+x.d+" "+CAT[x.c][0]).map(canon);return x._h}
+function vocab(){if(!_v){var s={};P.forEach(function(x){hay(x).forEach(function(w){s[w]=1})});SYN.forEach(function(g){g.forEach(function(w){if(/^[a-z]/.test(w))s[w]=1})});_v=Object.keys(s)}return _v}
+function lev(a,b){var p=[],i,j,c;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){c=[i];for(j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+function spell(t){if(CN[t]||/^\d/.test(t)||/[\u0900-\u097f]/.test(t)||t.length<3)return t;var V=vocab();if(V.some(function(w){return w.indexOf(t)===0}))return t;var best=t,bd=9;V.forEach(function(w){if(w.length<3)return;var d=lev(t,w);if(d<bd){bd=d;best=w}});return bd<=(t.length>5?2:1)?best:t}
+function smart(raw){
+ var s=" "+String(raw).toLowerCase()+" ",mx=0,mn=0,fixed=false,tk=[],D=[];
+ s=s.replace(/₹|\brs\.?|rupees?|rupaye|\binr\b/g," ").replace(/(\d),(\d)/g,"$1$2");
+ s=s.replace(/(\d+)\s*(?:k|hazar|hazaar)\b/g,function(_,n){return n*1000});
+ s=s.replace(/\b(?:under|below|upto|up to|less than|within|max|budget|cheaper than)\s*(\d+)/g,function(_,n){mx=+n;return " "});
+ s=s.replace(/(\d+)\s*(?:se kam|se neeche|tak|ke andar|ke neeche|or less|and below|से कम|से नीचे|तक|के अंदर)/g,function(_,n){mx=+n;return " "});
+ s=s.replace(/\b(?:above|over|more than|minimum|min|atleast|at least)\s*(\d+)/g,function(_,n){mn=+n;return " "});
+ s=s.replace(/(\d+)\s*(?:se upar|se zyada|se jyada|ke upar|or more|and above|से ऊपर|से ज़्यादा|से ज्यादा)/g,function(_,n){mn=+n;return " "});
+ words(s).forEach(function(w){if(STOP[w])return;if(/^\d{3,}$/.test(w)&&!mx){mx=+w;return}var d=spell(w);if(d!==w)fixed=true;D.push({mandir:"temple",wood:"wooden"}[canon(d)]||d);tk.push(canon(d))});
+ return{mx:mx,mn:mn,fix:fixed,text:D.join(" "),toks:tk,ok:function(x){if(mx&&x.p>mx)return false;if(mn&&x.p<mn)return false;var h=hay(x);return tk.every(function(t){return h.some(function(w){return w===t||w.indexOf(t)===0})})}}}
+function setQ(t){$("s").value=t;q=t;$("sg").style.display="none";if(location.hash&&location.hash!=="#home")location.hash="home";draw();window.scrollTo(0,0)}
+function extras(R,L){
+ var on=!!q.trim(),h="",r="";
+ if(on){var b=[];
+  if(R.fix)b.push(T("Spelling theek karke dikha rahe hain: ","Showing results for: ","सही वर्तनी के साथ नतीजे: ")+"<b>"+esc(R.text)+"</b>");
+  if(R.mx)b.push(T("₹"+R.mx+" tak","Under ₹"+R.mx,"₹"+R.mx+" से कम"));
+  if(R.mn)b.push(T("₹"+R.mn+" se upar","Above ₹"+R.mn,"₹"+R.mn+" से ऊपर"));
+  b.push(L.length+T(" products mile"," products found"," प्रोडक्ट मिले"));h=b.join(" · ");
+  var c={},best="all",bn=0;L.forEach(function(x){c[x.c]=(c[x.c]||0)+1;if(c[x.c]>bn){bn=c[x.c];best=x.c}});
+  r="<b>"+T("Related searches","Related searches","संबंधित खोज")+'</b><div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">'+REL[best].map(function(t){return'<button class="chip" data-s="'+esc(t)+'">'+esc(t)+"</button>"}).join("")+"</div>"}
+ $("note").innerHTML=h;$("rel").innerHTML=r;
+ $("more").innerHTML=L.length>SHOWN?'<button class="btn" id="mb">'+T("Aur dikhayein","Show more","और दिखाएँ")+" ("+(L.length-SHOWN)+")</button>":"";if($("mb"))$("mb").onclick=function(){SHOWN+=24;draw()};
+ [].forEach.call($("rel").querySelectorAll("[data-s]"),function(b){b.onclick=function(){setQ(b.dataset.s)}})}
+function sugg(){
+ var v=$("s").value.trim(),b=$("sg");if(v.length<2){b.style.display="none";return}
+ var R=smart(v),o=[],low=v.toLowerCase();
+ if(R.fix)o.push([R.text+(R.mx?" under "+R.mx:""),T("Kya aap ye dhundh rahe the: ","Did you mean: ","क्या आप ये ढूँढ रहे थे: ")+R.text]);
+ POP.forEach(function(p){if(o.length<7&&p!==low&&smart(p).toks.some(function(t){return R.toks.some(function(u){return t.indexOf(u)===0||u.indexOf(t)===0})}))o.push([p,p])});
+ P.forEach(function(x){if(o.length<8&&x.n.toLowerCase().indexOf(low)>-1)o.push([x.n,x.n])});
+ b.innerHTML=o.map(function(a){return'<div class="si" data-v="'+esc(a[0])+'">'+esc(a[1])+"</div>"}).join("");
+ b.style.display=o.length?"block":"none"}
+var S=`Aapke naap, pasand aur budget|Made by hand to your size, taste and budget, in sheesham, teak, mango or neem wood.|आपके साइज़, पसंद और बजट के हिसाब से, शीशम, सागौन, आम या नीम की लकड़ी में हाथ से बनाए जाते हैं।
+Ye mandir aapke order par banta hai|This temple is made to order for you. The final price is confirmed according to size, wood and finish.|यह मंदिर आपके ऑर्डर पर बनता है। अंतिम कीमत साइज़, लकड़ी और फिनिश के हिसाब से तय होती है।
+Banne aur delivery ka samay order confirm|Making and delivery time is shared when the order is confirmed|बनने और डिलीवरी का समय ऑर्डर कन्फर्म होते समय बताया जाता है
+Hum aapko WhatsApp par offer bhejenge|We will send you the offer on WhatsApp.|हम आपको व्हाट्सऐप पर ऑफर भेजेंगे।
+Haath se bane lakdi ke mandir, pooja ka saaman|Handcrafted wooden temples, puja items and gifts.|हाथ से बने लकड़ी के मंदिर, पूजा का सामान और गिफ्ट।
+Doosri websites par bhi dekhiye|Check other websites too, then compare their price here with ours. We keep our prices simple and clear.|दूसरी वेबसाइट्स पर भी देखिए, फिर यहाँ उनकी कीमत हमारी कीमत से तुलना कीजिए। हम सीधी और साफ़ कीमत रखते हैं।
+Yaha likhein ya mic dabayein|Type here or press the mic…|यहाँ लिखें या माइक दबाएँ…
+Apni photo ya idea bhejein, hum waisa|Send us your photo or idea and we will make a temple just like it.|अपनी फोटो या आइडिया भेजें, हम वैसा ही मंदिर बनाएँगे।
+Aapke ghar ki jagah, size aur design|We make temples to order for your space, size and design. Upload a photo you like and we will try to build one just like it.|आपके घर की जगह, साइज़ और डिज़ाइन के हिसाब से हम ऑर्डर पर मंदिर बनाते हैं। अपनी पसंद की फोटो अपलोड करें, हम वैसा ही बनाने की कोशिश करेंगे।
+Ye sirf namune hain|These are only samples. Tell us what you like.|ये सिर्फ़ नमूने हैं। आप अपनी पसंद बताइए।
+Aapki zarurat ya idea|Your requirement or idea (size, design, colour)|आपकी ज़रूरत या आइडिया (साइज़, डिज़ाइन, रंग)
+Ye product order par|This product is made to order or special, so refund or replacement is not available (if it is our fault, we will fix it for free).|यह प्रोडक्ट ऑर्डर पर बना या खास है, इसलिए रिफंड या रिप्लेसमेंट नहीं होता (हमारी गलती हो तो हम मुफ़्त में ठीक करेंगे)।
+Order karke aap hamari shartein|By ordering, you accept our terms.|ऑर्डर करके आप हमारी शर्तें मानते हैं।
+Order se pehle hum product ki sahi jaankari|Before you order, we show you the correct product details, size and photos. Products that do not get a refund or replacement are marked ‘No refund / replacement’ on the product page.|ऑर्डर से पहले हम प्रोडक्ट की सही जानकारी, साइज़ और फोटो दिखाते हैं। जिन प्रोडक्ट पर रिफंड या रिप्लेसमेंट नहीं मिलता, उन पर प्रोडक्ट पेज पर ‘No refund / replacement’ का निशान होता है।
+Jo products order par aapki pasand se bante hain|Products made to order to your choice (custom), and products carrying this mark, are not eligible for refund or replacement. We tell you this before confirming your order.|जो प्रोडक्ट ऑर्डर पर आपकी पसंद से बनते हैं (कस्टम) और जिन पर यह निशान है, उन पर रिफंड या रिप्लेसमेंट नहीं होता। यह बात हम ऑर्डर कन्फर्म करने से पहले आपको बता देते हैं।
+Agar product hamari galti se|If a product arrives faulty, wrong or broken because of our mistake (such as wrong size, a making defect or packing damage), we will fix it for free: repair, rework or a replacement where needed. Send a photo/video within 48 hours of delivery.|अगर प्रोडक्ट हमारी गलती से खराब, गलत या टूटा हुआ आए (जैसे गलत साइज़, बनावट की खराबी या पैकिंग में टूट-फूट), तो हम उसे मुफ़्त में ठीक करेंगे: रिपेयर, दोबारा काम या ज़रूरत पड़ने पर रिप्लेसमेंट। डिलीवरी के 48 घंटे के अंदर फोटो/वीडियो भेजें।
+Agar nuksaan customer ki wajah se|If the damage is due to the customer (such as misuse, water or fire damage, self-modification, or changing the design or size after ordering), the repair or rework charge will have to be paid by the customer. We will tell you the charge beforehand.|अगर नुकसान ग्राहक की वजह से हो (जैसे गलत इस्तेमाल, पानी या आग से खराबी, खुद बदलाव, या ऑर्डर के बाद डिज़ाइन या साइज़ बदलना), तो रिपेयर या नए काम का जो भी चार्ज लगेगा वह ग्राहक को देना होगा। चार्ज हम पहले ही बता देंगे।
+Hamari support team WhatsApp|Our support team helps you on WhatsApp. If there is any problem, contact us with your order details.|हमारी सपोर्ट टीम व्हाट्सऐप पर आपकी मदद करती है। कोई भी दिक्कत हो तो ऑर्डर की जानकारी के साथ संपर्क करें।
+Custom order me kaam shuru|For custom orders, we show you the design and price before starting work. Work begins only after your approval.|कस्टम ऑर्डर में काम शुरू करने से पहले हम डिज़ाइन और कीमत आपको दिखाते हैं। आपकी मंज़ूरी के बाद ही काम शुरू होता है।
+Haath se bane lakdi ke mandir|Handcrafted wooden temples|हाथ से बने लकड़ी के मंदिर
+Sheesham, teak aur aam ki lakdi|Sheesham, teak and mango wood · Sacred and beautiful for your home|शीशम, सागौन और आम की लकड़ी · आपके घर के लिए पवित्र और सुंदर
+Mandir, diya, chowki search karein|Search temple, diya, chowki…|मंदिर, दीया, चौकी खोजें…
+Poore India me delivery. Order par bane|Delivery across India. For made-to-order products, the making and delivery time depends on size and design, and is shared when the order is confirmed.|पूरे भारत में डिलीवरी। ऑर्डर पर बने प्रोडक्ट के बनने और डिलीवरी का समय साइज़ और डिज़ाइन पर निर्भर करता है, जो ऑर्डर कन्फर्म करते समय बताया जाता है।
+{B} me hum|At {B} we make handcrafted wooden temples, puja items, decor and gifts to order. We focus on beautiful design, strong wood and fair prices.|{B} में हम हाथ से लकड़ी के मंदिर, पूजा का सामान, डेकोर और गिफ्ट ऑर्डर पर बनाते हैं। हमारा ध्यान सुंदर डिज़ाइन, मज़बूत लकड़ी और सही दाम पर है।
+Har product sheesham|Every product comes in sheesham, teak, mango or neem wood, and we want your puja corner to look calm and beautiful.|हर प्रोडक्ट शीशम, सागौन, आम या नीम की लकड़ी में आता है, और हम चाहते हैं कि आपका पूजा कोना शांत और खूबसूरत दिखे।
+Order WhatsApp par confirm|Orders are confirmed on WhatsApp. Pay by UPI or bank transfer.|ऑर्डर व्हाट्सऐप पर कन्फर्म होता है। पेमेंट UPI या बैंक ट्रांसफर से होता है।
+Agar product tootkar|If the product arrives broken or damaged, send a photo/video on WhatsApp within 48 hours of delivery. We will replace or refund.|अगर प्रोडक्ट टूटा या खराब हालत में पहुँचे, तो डिलीवरी के 48 घंटे के अंदर फोटो/वीडियो व्हाट्सऐप पर भेजें। हम बदलकर देंगे या पैसे वापस करेंगे।
+Apni pasand ka size|Want your own size or design? Tell us on WhatsApp and we will send a quote.|अपनी पसंद का साइज़ या डिज़ाइन चाहिए? व्हाट्सऐप पर बताइए, हम कोट भेजेंगे।
+Sheesham, teak, aam (mango)|Sheesham, teak, mango and neem. The wood name is written in each product description.|शीशम, सागौन, आम और नीम। हर प्रोडक्ट के विवरण में लकड़ी का नाम लिखा होता है।
+Products cart me daalein, naam|Add products to the cart, fill in your name and address, and send the order on WhatsApp. We will confirm and share payment details.|प्रोडक्ट कार्ट में डालें, नाम और पता भरें, और ऑर्डर व्हाट्सऐप पर भेजें। हम कन्फर्म करके पेमेंट की जानकारी भेजेंगे।
+12 inch chhoti jagah|12 inch suits small spaces or shelves, 18 to 24 inch suits average homes, and 30 to 36 inch suits large puja corners.|12 इंच छोटी जगह या शेल्फ के लिए, 18 से 24 इंच आम घर के लिए, और 30 से 36 इंच बड़े पूजा कोने के लिए ठीक रहता है।
+Kuch bade mandir parts me|Some large temples come in parts. An assembly guide is included.|कुछ बड़े मंदिर हिस्सों में आते हैं। उनके साथ असेंबली गाइड जाती है।
+Haan, WhatsApp par size|Yes, tell us the size and design on WhatsApp.|हाँ, व्हाट्सऐप पर साइज़ और डिज़ाइन बताइए।
+Aapka sawal ya custom order|Your question or custom order details|आपका सवाल या कस्टम ऑर्डर की जानकारी
+=Home|Home|होम
+=About|About|हमारे बारे में
+=Shipping|Shipping|शिपिंग
+=FAQ|FAQ|सवाल-जवाब
+=Contact|Contact|संपर्क
+=Cart|Cart|कार्ट
+=Popular|Popular|लोकप्रिय
+=Price: kam se zyada|Price: low to high|कीमत: कम से ज़्यादा
+=Price: zyada se kam|Price: high to low|कीमत: ज़्यादा से कम
+=Cart khali hai.|Your cart is empty.|कार्ट खाली है।
+=Aapka Cart|Your Cart|आपका कार्ट
+=Aapka naam|Your name|आपका नाम
+=Poora address aur pincode|Full address and pincode|पूरा पता और पिनकोड
+=WhatsApp par order karein|Order on WhatsApp|व्हाट्सऐप पर ऑर्डर करें
+=Koi product nahi mila.|No products found.|कोई प्रोडक्ट नहीं मिला।
+=Poore India me delivery|Delivery across India|पूरे भारत में डिलीवरी
+=100% real wood|100% real wood|100% असली लकड़ी
+=WhatsApp par order|Order on WhatsApp|व्हाट्सऐप पर ऑर्डर
+=Gift packing|Gift packing|गिफ्ट पैकिंग
+=Hamare baare me|About us|हमारे बारे में
+=Hum kya dete hain|What we offer|हम क्या देते हैं
+=Ghar ke liye alag alag size ke mandir|Temples in different sizes for every home|हर घर के लिए अलग-अलग साइज़ के मंदिर
+=Custom size aur custom naam wale orders|Custom sizes and custom name orders|कस्टम साइज़ और नाम वाले ऑर्डर
+=Gifting ke liye khaas packing|Special packing for gifting|गिफ्ट के लिए खास पैकिंग
+=Products dekhein|View products|प्रोडक्ट देखें
+=Shipping, Payment aur Return|Shipping, Payment and Return|शिपिंग, पेमेंट और रिटर्न
+=Delivery|Delivery|डिलीवरी
+=Payment|Payment|पेमेंट
+=Return aur nuksaan|Returns and damage|रिटर्न और नुकसान
+=Custom orders|Custom orders|कस्टम ऑर्डर
+=Aksar puchhe jaane wale sawal|Frequently asked questions|अक्सर पूछे जाने वाले सवाल
+=Kaunsi lakdi use hoti hai?|Which wood is used?|कौन सी लकड़ी इस्तेमाल होती है?
+=Order kaise karein?|How do I order?|ऑर्डर कैसे करें?
+=Mandir ka sahi size kaise chunein?|How do I choose the right temple size?|मंदिर का सही साइज़ कैसे चुनें?
+=Kya mandir khud lagana padta hai?|Do I have to assemble the temple?|क्या मंदिर खुद लगाना पड़ता है?
+=Kya custom design mil sakta hai?|Can I get a custom design?|क्या कस्टम डिज़ाइन मिल सकता है?
+=Hamse sampark karein|Contact us|हमसे संपर्क करें
+=WhatsApp par baat karein|Chat on WhatsApp|व्हाट्सऐप पर बात करें
+=Sandesh bhejein|Send a message|संदेश भेजें
+=WhatsApp par bhejein|Send on WhatsApp|व्हाट्सऐप पर भेजें
+=Pehle order par 10% chhoot|10% off on your first order|पहले ऑर्डर पर 10% छूट
+=Mandir par special offer|Special offer on temples|मंदिर पर खास ऑफर
+=WhatsApp par offer paayein|Get an offer on WhatsApp|व्हाट्सऐप पर ऑफर पाएँ
+=Custom|Custom|कस्टम
+=NEW|NEW|नया
+=Mandir dekhein|Shop temples|मंदिर देखें
+=Custom mandir banwayein|Get a custom temple made|कस्टम मंदिर बनवाएँ
+=Trending abhi|Trending now|अभी ट्रेंडिंग
+=Apna mandir, apni pasand se|Your temple, your way|अपना मंदिर, अपनी पसंद से
+=Khaas products|Featured products|खास प्रोडक्ट
+=Photo ya idea bhejein|Send a photo or idea|फोटो या आइडिया भेजें
+=Design aur price paayein|Get design and price|डिज़ाइन और कीमत पाएँ
+=Approve karein, hum banate hain|Approve it and we build it|मंज़ूर करें, हम बनाते हैं
+=Ghar tak delivery|Delivered to your home|घर तक डिलीवरी
+=Photo upload karein|Upload your photo|फोटो अपलोड करें
+=Custom Mandir — Apni pasand ka|Custom Temple — made your way|कस्टम मंदिर — अपनी पसंद का
+=Kaise kaam karta hai|How it works|कैसे काम करता है
+=Sample designs|Sample designs|सैंपल डिज़ाइन
+=Sample design|Sample design|सैंपल डिज़ाइन
+=Phone / WhatsApp number|Phone / WhatsApp number|फोन / व्हाट्सऐप नंबर
+=Size pata nahi|Not sure about size|साइज़ पता नहीं
+=Custom size (note me likhein)|Custom size (write in note)|कस्टम साइज़ (नोट में लिखें)
+=Lakdi pata nahi|Not sure about wood|लकड़ी पता नहीं
+=Apni pasand ki photo upload karein (optional)|Upload a photo you like (optional)|अपनी पसंद की फोटो अपलोड करें (वैकल्पिक)
+=Request bhejein|Send request|रिक्वेस्ट भेजें
+=Terms & Conditions|Terms & Conditions|नियम और शर्तें
+=T&C|T&C|नियम व शर्तें
+=T&C padhein|Read T&C|नियम पढ़ें
+=Support se baat karein|Talk to support|सपोर्ट से बात करें
+=No refund / replacement.|No refund / replacement.|रिफंड / रिप्लेसमेंट नहीं।
+=Made to order — aapki pasand se banta hai|Made to order — built to your choice|ऑर्डर पर बना — आपकी पसंद से बनता है
+=Hamari galti ho to free repair ya replacement|Free repair or replacement if it is our fault|हमारी गलती हो तो मुफ़्त रिपेयर या रिप्लेसमेंट
+=Is jaisa custom banwayein|Get a custom one like this|ऐसा ही कस्टम बनवाएँ
+=Transparency|Transparency|पारदर्शिता
+=No refund / replacement wale products|Products with no refund / replacement|बिना रिफंड / रिप्लेसमेंट वाले प्रोडक्ट
+=Hamari galti ho to|If it is our fault|अगर हमारी गलती हो
+=Customer ki wajah se ho to|If it is the customer's doing|अगर ग्राहक की वजह से हो
+=Support team|Support team|सपोर्ट टीम
+=Custom orders ka process|Custom order process|कस्टम ऑर्डर की प्रक्रिया
+=Starting price|Starting price|शुरुआती कीमत
+=Compare|Compare|तुलना
+=Videos|Videos|वीडियो
+=Blog|Blog|ब्लॉग
+=Price Compare|Price Compare|कीमत की तुलना
+=Product chunein|Choose a product|प्रोडक्ट चुनें
+=Compare karein|Compare|तुलना करें
+=Video jald aa raha hai|Video coming soon|वीडियो जल्द आ रहा है
+=Hamare videos|Our videos|हमारे वीडियो
+=Hamare articles|Our articles|हमारे लेख
+=Sab articles|All articles|सभी लेख
+=Virtual Guide|Virtual Guide|वर्चुअल गाइड
+=Baat karein|Talk|बात करें
+=Doosri website ka naam|Name of the other website|दूसरी वेबसाइट का नाम
+=Unki price (₹)|Their price (₹)|उनकी कीमत (₹)
+=Hamari compared prices|Our compared prices|हमारी तुलना की गई कीमतें
+=Aur products|More products|और प्रोडक्ट
+=India (+91)|India (+91)|भारत (+91)
+=Other country|Other country|दूसरा देश
+=Mobile number|Mobile number|मोबाइल नंबर
+=Phone number|Phone number|फोन नंबर
+=Shehar (city)|City|शहर
+=Pincode|Pincode|पिनकोड
+=ZIP / Postal code|ZIP / Postal code|ज़िप / पोस्टल कोड
+=Poora address (ghar ka number, gali, area)|Full address (house no., street, area)|पूरा पता (मकान नंबर, गली, इलाका)
+=Pavitra dhwani sunne ke liye dabayein|Press to hear sacred sounds|पवित्र ध्वनि सुनने के लिए दबाएँ
+=Abhi order karein|Order now|अभी ऑर्डर करें
+=Add ho gaya|Added|जुड़ गया
+=Asli lakdi|Real wood|असली लकड़ी
+=Sheesham, teak, aam aur neem|Sheesham, teak, mango and neem|शीशम, सागौन, आम और नीम
+=Custom banwayein|Get it custom made|कस्टम बनवाएँ
+=Apni photo se mandir|A temple from your photo|अपनी फोटो से मंदिर
+=Seedha ghar tak|Straight to your door|सीधे घर तक
+=WhatsApp par madad|Help on WhatsApp|व्हाट्सऐप पर मदद
+=Jaldi links|Quick links|ज़रूरी लिंक
+=Madad|Help|मदद
+=Follow karein|Follow us|फ़ॉलो करें
+=Special offer aapke liye|A special offer for you|आपके लिए खास ऑफर
+=Offer paayein|Get the offer|ऑफर पाएँ
+=Aapka naam (optional)|Your name (optional)|आपका नाम (वैकल्पिक)
+=Sabse popular videos|Most popular videos|सबसे लोकप्रिय वीडियो
+=Latest Shorts|Latest Shorts|नए शॉर्ट्स
+=YouTube par channel dekhein|Visit our YouTube channel|हमारा YouTube चैनल देखें
+=Aapke ghar ke liye, order par bane lakdi ke mandir|Wooden temples made to order, just for your home|आपके घर के लिए, ऑर्डर पर बने लकड़ी के मंदिर
+=Sab videos →|All videos →|सभी वीडियो →
+=Sab articles →|All articles →|सभी लेख →
+=Aap suggest karein|You suggest|आप सुझाएँ
+=Natural polish|Natural polish|प्राकृतिक पॉलिश
+=Dark walnut|Dark walnut|गहरा अखरोट
+=Golden touch|Golden touch|सुनहरा टच
+=Painted (rang bataiyen)|Painted (tell us the colour)|पेंटेड (रंग बताइए)
+=Doosri sites se price compare karein|Compare price with other sites|दूसरी साइट्स से कीमत की तुलना करें
+=Order par banta hai|Made to order|ऑर्डर पर बनता है
+=Har mandir aapke liye|Every temple made for you|हर मंदिर आपके लिए
+=Aapke naap ka|Made to your size|आपके नाप का
+=Size aur design aap chunein|You choose size and design|साइज़ और डिज़ाइन आप चुनें
+=Mandir ke design dekhein|View temple designs|मंदिर के डिज़ाइन देखें
+=Apna mandir banwayein|Get your temple made|अपना मंदिर बनवाएँ
+=Apni pasand chunein|Choose your options|अपनी पसंद चुनें
+=Lakdi|Wood|लकड़ी
+=Finish|Finish|फिनिश
+=se shuru|onwards|से शुरू
+=Koi khaas requirement (naap, design, rang…)|Any special requirement (size, design, colour…)|कोई खास ज़रूरत (नाप, डिज़ाइन, रंग…)
+=Number nahi dena? Seedha WhatsApp par baat karein|Rather not share a number? Chat on WhatsApp directly|नंबर नहीं देना? सीधे व्हाट्सऐप पर बात करें
+=Offer|Offer|ऑफर
+=Aaj ke offers|Today's offers|आज के ऑफर
+=Offer pao WhatsApp par|Get offer on WhatsApp|व्हाट्सऐप पर ऑफर पाएँ`;
+var W=`Mandir|Temple|मंदिर;Sab products|All products|सभी प्रोडक्ट;Aur products|More products|और प्रोडक्ट;Sab|All|सभी;Cart me daalein|Add to cart|कार्ट में डालें;Puchhein|Ask|पूछें;Haath se tarasha aur polish kiya hua|Hand-carved and polished|हाथ से तराशा और पॉलिश किया हुआ;Custom size/design available||कस्टम साइज़/डिज़ाइन उपलब्ध;Category:||श्रेणी:;Total:||कुल:;Indore||इंदौर;Madhya Pradesh||मध्य प्रदेश;Handcrafted in||हस्तनिर्मित;Handcrafted||हस्तनिर्मित;hand polished||हाथ से पॉलिश किया हुआ;height||ऊँचाई;inch||इंच;Wooden Mandir||लकड़ी का मंदिर;Pooja Items||पूजा का सामान;Home Decor||होम डेकोर;Kitchen & Serving||किचन और सर्विंग;Gifts & Toys||गिफ्ट और खिलौने;Wall Mounted||दीवार पर लगने वाला;Set Of 6||6 का सेट;Wooden||लकड़ी का;Wood||लकड़ी;wood||लकड़ी;Sheesham||शीशम;Teak||सागौन;Mango||आम;Neem||नीम;Home||घर का;Carved||नक्काशीदार;Door||दरवाज़े वाला;Drawer||दराज़ वाला;Pillar||स्तंभ वाला;Dome||गुंबद वाला;Foldable||तह होने वाला;Travel||यात्रा;Mini||मिनी;Temple||मंदिर;Pooja||पूजा;Chowki||चौकी;Aarti||आरती;Thali||थाली;Agarbatti||अगरबत्ती;Stand||स्टैंड;Diya||दीया;Kumkum||कुमकुम;Box||डिब्बा;Chandan||चंदन;Samagri||सामग्री;Tray||ट्रे;Bell||घंटी;Hanging||लटकने वाला;Kalash||कलश;Rehal||रेहल;Book||पुस्तक;Ganesh||गणेश;Murti||मूर्ति;Laddu Gopal||लड्डू गोपाल;Singhasan||सिंहासन;Tulsi||तुलसी;Pot||गमला;Dhoop||धूप;Holder||होल्डर;Mala||माला;Aasan||आसन;Panchpatra||पंचपात्र;Jyot||ज्योत;Prasad||प्रसाद;Bowl||कटोरी;Set||सेट;Decor||डेकोर;Wall||दीवार;Shelf||शेल्फ;Floating||तैरती;Key||चाबी;Jali||जाली;Panel||पैनल;Clock||घड़ी;Photo||फोटो;Frame||फ्रेम;Flower||फूल;Vase||गुलदान;Tea||चाय;Light||लाइट;Elephant||हाथी;Showpiece||शोपीस;Name||नाम;Plate||प्लेट;Custom||कस्टम;Lamp||लैंप;Shade||शेड;Planter||प्लांटर;Bookends||बुकएंड;Pair||जोड़ी;Om||ॐ;Swing||झूला;Jhula||झूला;Small||छोटा;Large||बड़ा;Coaster||कोस्टर;Jewellery||गहनों का;Mirror||आईना;Shoe||जूता;Rack||रैक;Side||साइड;Table||टेबल;Round||गोल;Kitchen||किचन;Serving||सर्विंग;Spoon||चम्मच;Rolling Pin Belan||बेलन;Chopping Board||चॉपिंग बोर्ड;Masala||मसाला;Dabba||डिब्बा;Spice||मसाला;Bread||ब्रेड;Salad||सलाद;Cheese||चीज़;Board||बोर्ड;Mortar And Pestle||खल-बट्टा;Chai||चाय;Roti||रोटी;Dry Fruit||ड्राई फ्रूट;Tea Bag||चाय बैग;Bottle||बोतल;Gifts||गिफ्ट;Gift||गिफ्ट;Toys||खिलौने;Toy||खिलौना;Puzzle||पज़ल;Game||गेम;Pen||पेन;Desk||डेस्क;Visiting Card||विज़िटिंग कार्ड;Card||कार्ड;Mobile||मोबाइल;Chess||शतरंज;Ludo||लूडो;Truck||ट्रक;Kids||बच्चों का;Name Blocks||नाम ब्लॉक्स;Blocks||ब्लॉक्स;Rakhi||राखी;Diwali||दिवाली;Hamper||हैम्पर;Magnet||चुंबक;Bookmark||बुकमार्क;Tic Tac Toe||टिक टैक टो;Birds||पक्षी;Keychain||चाबी का छल्ला;Large||बड़ा;Custom / Made to Order||कस्टम / ऑर्डर पर बना;Made to Order||ऑर्डर पर बना;Made to order||ऑर्डर पर बना;final price size aur design ke hisaab se|final price depends on size and design|कीमत साइज़ और डिज़ाइन के हिसाब से;Your Wall Size||आपकी दीवार का साइज़;Your Design||आपका डिज़ाइन;Your Text||आपका टेक्स्ट;Your Size||आपका साइज़;Bulk Order||थोक ऑर्डर;Corporate||कॉर्पोरेट;Wall Temple||दीवार वाला मंदिर;Carved Temple||नक्काशीदार मंदिर;Name Plate||नेम प्लेट;Custom size||कस्टम साइज़;Size||साइज़;Text||टेक्स्ट;Design||डिज़ाइन;Gift Set||गिफ्ट सेट`;
+var EX={},SE=[],WE={},WH={};
+S.split(/\n/).forEach(function(r){if(!r)return;var f=r.split("|");if(f[0].charAt(0)==="=")EX[f[0].slice(1)]=[f[1],f[2]];else SE.push([f[0],f[1],f[2]])});
+W.split(";").forEach(function(r){var f=r.split("|");if(f[0]){if(f[1])WE[f[0]]=f[1];if(f[2])WH[f[0]]=f[2]}});
+function rx(m){var k=Object.keys(m).sort(function(a,b){return b.length-a.length}).map(function(s){return s.replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&")});return k.length?new RegExp("(^|[^A-Za-z])("+k.join("|")+")(?![A-Za-z])","g"):null}
+var RE={en:rx(WE),hi:rx(WH)},MP={en:WE,hi:WH};
+function conv(o){
+ var n=o.trim();if(!n||LANG==="hl")return o;var L=LANG==="en"?0:1;
+ var i=o.indexOf(n),lead=o.slice(0,i),trail=o.slice(i+n.length),z=n.split(BR).join("{B}"),m=z.match(/^([^A-Za-z0-9\u0900-\u097f{]*)([\s\S]*)$/),r=null,e=EX[m[2]];
+ if(e&&e[L])r=m[1]+e[L];
+ else{for(var j=0;j<SE.length;j++)if(z.indexOf(SE[j][0])>-1&&SE[j][L+1]){r=SE[j][L+1];break}
+  if(r===null){var re=RE[LANG],mp=MP[LANG];r=re?z.replace(re,function(_,a,k){return a+mp[k]}):z}}
+ return lead+r.split("{B}").join(BR)+trail}
+function tr(){
+ if(LANG==="hl"&&!_trd)return;_trd=true;
+ if(obs)obs.disconnect();
+ var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE)$/.test(p.nodeName)||(p.closest&&p.closest("[data-nt]")))return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT}}),n;
+ while(n=w.nextNode()){if(n._o===undefined)n._o=n.nodeValue;var v=conv(n._o);if(n.nodeValue!==v)n.nodeValue=v}
+ [].forEach.call(document.querySelectorAll("[placeholder]"),function(e){if(e._p===undefined)e._p=e.getAttribute("placeholder");var v=conv(e._p);if(e.getAttribute("placeholder")!==v)e.setAttribute("placeholder",v)});
+ if(obs)obs.observe(document.body,{childList:true,subtree:true,characterData:true})}
+function initUI(){
+ var hl=function(){document.documentElement.lang=LANG==="hi"?"hi":"en"};hl();
+ $("lang").value=LANG;
+ $("lang").onchange=function(){LANG=this.value;try{localStorage.setItem("lg_lang",LANG)}catch(e){}hl();draw();cartUI();tr()};
+ $("sg").onclick=function(e){var t=e.target.closest(".si");if(t)setQ(t.dataset.v)};
+ $("s").onkeydown=function(e){if(e.key==="Enter")$("sg").style.display="none"};
+ document.addEventListener("click",function(e){if(!e.target.closest(".sw"))$("sg").style.display="none"});
+ var pend=0;obs=new MutationObserver(function(){if(!pend){pend=1;requestAnimationFrame(function(){pend=0;tr()})}});
+ var bl=$("bl"),bt=$("bt"),oi=0,gone=0;
+ try{gone=sessionStorage.getItem("lg_bl")}catch(e){}
+ bt.textContent=TE[0];$("bsm").textContent=TS[0];
+ $("ol").innerHTML=OFFERS.map(function(t){return"<li>"+t+"</li>"}).join("");
+ $("ow").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Namaste! Mujhe offer chahiye.");
+ var alive=false,bx=0,by=0,vx=.5,vy=-.4,last=0;
+ function place(){bl.style.transform="translate("+bx+"px,"+by+"px)"}
+ function fly(){
+  var w=bl.offsetWidth||64,h=bl.offsetHeight||112;
+  alive=true;bl.className="bl";bl.style.display="block";
+  bx=Math.random()*Math.max(1,innerWidth-w-8)+4;by=innerHeight-h-16;
+  vx=(Math.random()<.5?-1:1)*(.35+Math.random()*.35);vy=-(.3+Math.random()*.3);place();
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  (function step(t){
+   if(!alive)return;var dt=Math.min(40,(t-last)||16)/16;last=t;
+   if(Math.random()<.012){vx+=(Math.random()-.5)*.5;vy+=(Math.random()-.5)*.5}
+   vx=Math.max(-.95,Math.min(.95,vx));vy=Math.max(-.7,Math.min(.7,vy));
+   bx+=vx*dt;by+=vy*dt;
+   var W=innerWidth-bl.offsetWidth-4,H=innerHeight-bl.offsetHeight-4;
+   if(bx<4){bx=4;vx=Math.abs(vx)}if(bx>W){bx=W;vx=-Math.abs(vx)}
+   if(by<80){by=80;vy=Math.abs(vy)}if(by>H){by=H;vy=-Math.abs(vy)}
+   place();requestAnimationFrame(step)})(0)}
+ function popB(){
+  if(!alive)return;alive=false;
+  var r=$("bb").getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,E=["🎉","✨","🎁","🪔","🎊","⭐","🧡","🎈"];
+  bl.classList.add("pop");
+  for(var i=0;i<16;i++){var s=document.createElement("span"),a=Math.PI*2*i/16+Math.random()*.4,d=55+Math.random()*70;
+   s.className="cf";s.setAttribute("data-nt","1");s.textContent=E[i%E.length];s.style.left=cx+"px";s.style.top=cy+"px";
+   s.style.setProperty("--dx",Math.cos(a)*d+"px");s.style.setProperty("--dy",Math.sin(a)*d+"px");s.style.setProperty("--r",(Math.random()*360-180)+"deg");
+   document.body.appendChild(s);(function(n){setTimeout(function(){n.remove()},900)})(s)}
+  setTimeout(function(){bl.style.display="none";showLP()},380);
+  setTimeout(function(){if(!gone)fly()},20000)}
+ if(!gone)setTimeout(fly,1500);
+ setInterval(function(){oi=(oi+1)%OFFERS.length;bt.textContent=TE[oi%TE.length];$("bsm").textContent=TS[oi%TS.length]},3500);
+ $("bb").onclick=popB;
+ $("blx").onclick=function(e){e.stopPropagation();alive=false;gone=1;bl.style.display="none";try{sessionStorage.setItem("lg_bl","1")}catch(x){}};
+ $("ovx").onclick=function(){$("ov").style.display="none"};
+ $("ov").onclick=function(e){if(e.target===this)this.style.display="none"};
+ tr()}
+
+// ===== v2: art images, home blocks, custom orders, T&C =====
+var SHOWN=24,_sg="",_trd=false,CFG={},T0=document.title,WOODS=[["#c98a52","#8a5224"],["#b8743c","#6e3d17"],["#d9a066","#9c6230"],["#a8622c","#5d3010"]],_art={},cimg="",_hv=false;
+function emo(t){var m=(String(t).match(/^\S+/)||["🎁"])[0];return /[A-Za-z0-9]/.test(m)?"🎁":m}
+function price(x){return"₹"+x.p.toLocaleString("en-IN")+(x.from?'<small> se shuru</small>':"")}
+function card(x){return'<a class="tc" href="#product-'+x.id+'"><div class="img" style="background:'+bg(x)+'">'+em(x)+(x.madeToOrder?'<span class="bdg">Order par banta hai</span>':"")+'</div><div class="info"><span class="nm">'+esc(x.n)+'</span><div class="pr">'+price(x)+'</div></div></a>'}
+function tags(x){var h="";
+ if(x.noReturn)h+='<div class="tag red">🚫 No refund / replacement. <a href="#terms">T&amp;C</a></div><p class="sm">Ye product order par ya khaas hai, isliye refund ya replacement nahi hota (hamari galti ho to hum free sahi karenge).</p>';
+ if(x.madeToOrder)h+='<div class="tag">🛠️ Made to order — aapki pasand se banta hai</div>';
+ return h+'<div class="tag ok">✅ Hamari galti ho to free repair ya replacement</div>'}
+function seoTag(x){var s=x.seo||{};document.title=s.t||x.n;var m=document.querySelector('meta[name="description"]');if(!m){m=document.createElement("meta");m.name="description";document.head.appendChild(m)}m.content=s.d||""}
+function shrink(file){return new Promise(function(ok,no){var im=new Image(),u=URL.createObjectURL(file);im.onload=function(){var s=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",.85))};im.onerror=no;im.src=u})}
+function customPromo(b){
+ return'<section class="blk"><div class="cp"><div class="cpt"><span class="spk">✨ NEW</span><h2>'+esc(b.title||"")+'</h2><div class="stp"><div>① Photo ya idea bhejein</div><div>② Design aur price paayein</div><div>③ Approve karein, hum banate hain</div><div>④ Ghar tak delivery</div></div><p class="lead2">Apni photo ya idea bhejein, hum waisa hi mandir banayenge.</p><a class="btn hl" href="#custom">📸 Photo upload karein</a></div><div class="cpi">'+[3,6,9].map(function(i){return'<div style="background:'+bg({id:i,c:"mandir"})+'"></div>'}).join("")+'</div></div></section>'}
+function renderHome(){
+ var H=CFG.home||{},hr=H.hero||{},h='<div class="hero2"><div class="ht"><h1>'+esc(hr.title||"")+'</h1><p>'+esc(hr.sub||"")+'</p><button class="btn" id="hb1">'+esc(hr.b1||"")+'</button><a class="btn hl" href="#custom">'+esc(hr.b2||"")+'</a></div><div class="hi" style="background:'+bg({id:2,c:"mandir"})+'"></div></div><section class="blk"><div class="why"><div><span>🛠️</span><b>Order par banta hai</b><small>Har mandir aapke liye</small></div><div><span>📐</span><b>Aapke naap ka</b><small>Size aur design aap chunein</small></div><div><span>🪵</span><b>Asli lakdi</b><small>Sheesham, teak, aam aur neem</small></div><div><span>🚚</span><b>Poore India me delivery</b><small>Seedha ghar tak</small></div><div><span>💬</span><b>Support team</b><small>WhatsApp par madad</small></div></div></section>';
+ (H.blocks||[]).forEach(function(b){if(!b.on)return;
+  if(b.type==="trending"){var L=P.filter(function(x){return x.trending});if(!L.length)L=P.slice(0,8);
+   h+='<section class="blk"><h2>'+esc(b.title||"")+'</h2><div class="sl"><button class="ar l" data-d="-1" aria-label="Previous">‹</button><div class="tr" id="tr">'+L.map(card).join("")+'</div><button class="ar r" data-d="1" aria-label="Next">›</button></div></section>'}
+  else if(b.type==="featured"){var F=P.filter(function(x){return x.featured}).reverse().slice(0,8);if(F.length)h+='<section class="blk"><h2>'+esc(b.title||"")+'</h2><div class="fg">'+F.map(card).join("")+'</div></section>'}
+  else if(b.type==="custom")h+=customPromo(b);
+  else if(b.type==="banner")h+='<section class="blk"><div class="bn">'+(b.img?'<div class="bi" style="background:url(\''+esc(b.img)+'\') center/cover"></div>':"")+'<div class="bt"><h2>'+esc(b.title||"")+'</h2><p>'+esc(b.text||"")+'</p>'+(b.btn?'<a class="btn" href="'+esc(b.link||"#home")+'"'+(/^https/.test(b.link||"")?' target="_blank" rel="noopener"':"")+'>'+esc(b.btn)+'</a>':"")+'</div></div></section>';
+  else if(b.type==="video"){var VL=CFG.videos||[];h+='<section class="blk"><h2>'+esc(b.title||"")+'</h2><div class="vg">'+vCards(VL.slice(0,3))+'</div>'+(CFG.yt?'<p><a class="btn hl" href="'+esc(CFG.yt)+'" target="_blank" rel="noopener">▶ YouTube par channel dekhein</a> <a href="#videos">Sab videos →</a></p>':"")+'</section>'}
+  else if(b.type==="blog"){var BL=blogPosts().slice(0,3);if(BL.length)h+='<section class="blk"><h2>'+esc(b.title||"")+'</h2><div class="bg3">'+BL.map(bCard).join("")+'</div><p><a href="#blog">Sab articles →</a></p></section>'}
+  else if(b.type==="text")h+='<section class="blk"><h2>'+esc(b.title||"")+'</h2><p>'+esc(b.text||"")+'</p></section>'});
+ $("hb").innerHTML=h;
+ var b1=$("hb1");if(b1)b1.onclick=function(){$("chips").scrollIntoView({behavior:"smooth"})};
+ [].forEach.call($("hb").querySelectorAll(".ar"),function(a){a.onclick=function(){slide(+a.dataset.d)}})}
+function slide(d){var t=$("tr");if(!t||!t.firstChild)return;var w=t.firstChild.offsetWidth+12||172;
+ var to=(d>0&&t.scrollLeft+t.clientWidth>=t.scrollWidth-4)?0:t.scrollLeft+d*w;if(t.scrollTo)t.scrollTo({left:to,behavior:"smooth"});else t.scrollLeft=to}
+document.addEventListener("pointerover",function(e){_hv=!!(e.target.closest&&e.target.closest(".sl"))});
+if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))setInterval(function(){if(!_hv&&!document.hidden&&$("tr"))slide(1)},3200);
+function renderCustom(pid){
+ var x=pid?BY[pid]:null,G=(CFG.gallery&&CFG.gallery.length)?CFG.gallery:[2,5,8,11,14,17].map(function(i){return{art:i}});
+ var gal=G.map(function(g,i){return'<div class="gi"><div class="gp" style="background:'+(g.img?"url('"+esc(g.img)+"') center/cover":bg({id:g.art||i+2,c:"mandir"}))+'"></div><small>'+esc(g.cap||"Sample design")+'</small></div>'}).join("");
+ var sz=["Size pata nahi","12 inch","18 inch","24 inch","30 inch","36 inch","Custom size (note me likhein)"],wd=["Lakdi pata nahi","Sheesham","Teak","Mango","Neem"];
+ $("v-custom").innerHTML='<div class="pg" style="max-width:900px"><div class="cp" style="display:block"><span class="spk">✨ NEW</span><h2>Custom Mandir — Apni pasand ka</h2><p>Aapke ghar ki jagah, size aur design ke hisaab se hum order par mandir banate hain. Apni pasand ki photo upload karein, hum usi ke jaisa banane ki koshish karenge.</p></div>'+
+ '<h3>Kaise kaam karta hai</h3><div class="stp" style="color:var(--tx)"><div>① Photo ya idea bhejein</div><div>② Design aur price paayein</div><div>③ Approve karein, hum banate hain</div><div>④ Ghar tak delivery</div></div>'+
+ '<h3>Sample designs</h3><div class="gal">'+gal+'</div><p class="sm">Ye sirf namune hain. Aap apni pasand batayein.</p>'+
+ '<div class="box"><input id="cn2" placeholder="Aapka naam"><input id="cph" placeholder="Phone / WhatsApp number" inputmode="tel"><select id="csz">'+sz.map(function(s){return"<option>"+s+"</option>"}).join("")+'</select><select id="cwd">'+wd.map(function(s){return"<option>"+s+"</option>"}).join("")+'</select><textarea id="cnt" rows="3" placeholder="Aapki zarurat ya idea (jaise size, design, rang)"></textarea><label style="display:block;font-size:14px;margin:6px 0">📸 Apni pasand ki photo upload karein (optional)</label><input type="file" id="cfile" accept="image/*"><div id="cpv"></div><button class="btn hl" id="cq">Request bhejein</button><div id="cmsg" data-nt="1" style="margin-top:10px;font-size:14px"></div></div></div>';
+ cimg="";if(x)$("cnt").value="Product: "+x.n+"\n";
+ $("cfile").onchange=function(){var f=this.files[0];if(!f)return;shrink(f).then(function(d){cimg=d;var p=$("cpv");p.style.display="block";p.style.background="url('"+d+"') center/cover"}).catch(function(){$("cmsg").textContent=T("Photo padh nahi paye.","Could not read the photo.","फोटो पढ़ नहीं पाए।")})};
+ $("cq").onclick=function(){
+  var nm=$("cn2").value.trim(),ph=$("cph").value.trim(),m=$("cmsg");
+  if(nm.length<2||ph.replace(/\D/g,"").length<8){m.textContent=T("Naam aur sahi phone number daalein.","Please enter your name and a valid phone number.","नाम और सही फोन नंबर डालें।");return}
+  $("cq").disabled=true;
+  fetch("/api/custom-request",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:nm,phone:ph,size:$("csz").value,wood:$("cwd").value,note:$("cnt").value,pid:pid||0,image:cimg})})
+  .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Error");return j})})
+  .then(function(j){var msg="Namaste! Maine custom mandir ki request bheji hai (Ref #"+j.id+"). Naam: "+nm+(cimg?". Maine photo upload ki hai.":".");
+   m.innerHTML=esc(T("Request mil gayi! Request number: ","Request received! Request number: ","रिक्वेस्ट मिल गई! रिक्वेस्ट नंबर: ")+"#"+j.id+" ")+'<a class="btn g" target="_blank" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'">💬 '+esc(T("WhatsApp par bhi bhejein","Also send on WhatsApp","व्हाट्सऐप पर भी भेजें"))+'</a>';$("cq").style.display="none"})
+  .catch(function(e){$("cq").disabled=false;m.textContent=e.message})}}
+function renderTerms(){var t=CFG.terms||[];$("v-terms").innerHTML='<div class="pg"><h2>Terms &amp; Conditions</h2>'+t.map(function(s){return'<div class="box"><b>'+esc(s.h)+'</b><p>'+esc(s.t)+'</p></div>'}).join("")+'<a class="btn g" href="https://wa.me/'+WA+'" target="_blank">💬 Support se baat karein</a></div>'}
+
+// ===== v3: all-category art, compare, videos, blog, voice guide =====
+function inner(k,st,lt,dk){var A='fill="url(#a)"',G='#e8b84a',cr='#fff4e0',g='<ellipse cx="60" cy="106" rx="40" ry="5" fill="#000" opacity=".12"/>';
+ if(k==="temple"){var roof=st===0?'<path d="M60 8C52 22 40 30 28 44H92C80 30 68 22 60 8Z" '+A+'/><circle cx="60" cy="6" r="3.5" fill="'+G+'"/>':st===1?'<path d="M60 10L90 30H30Z" '+A+'/><path d="M34 30H86L98 46H22Z" '+A+' opacity=".92"/><circle cx="60" cy="7" r="3" fill="'+G+'"/>':'<path d="M24 46L36 24H84L96 46Z" '+A+'/><path d="M48 24Q60 6 72 24Z" '+A+'/><circle cx="60" cy="8" r="3" fill="'+G+'"/>';
+  return roof+'<rect x="26" y="46" width="68" height="8" rx="2" fill="'+dk+'"/><rect x="30" y="54" width="60" height="42" '+A+'/><rect x="30" y="54" width="7" height="42" fill="'+dk+'"/><rect x="83" y="54" width="7" height="42" fill="'+dk+'"/><path d="M48 96V72Q60 58 72 72V96Z" fill="#3b1f0b"/><path d="M52 96V73Q60 63 68 73V96Z" fill="#f3b14a" opacity=".85"/><rect x="22" y="96" width="76" height="7" rx="2" fill="'+dk+'"/><rect x="16" y="103" width="88" height="7" rx="2" fill="'+lt+'"/><circle cx="43" cy="62" r="2" fill="#f3d58a"/><circle cx="77" cy="62" r="2" fill="#f3d58a"/>'}
+ if(k==="gift")return g+'<rect x="28" y="56" width="64" height="46" rx="3" '+A+'/><rect x="24" y="46" width="72" height="14" rx="3" fill="'+dk+'"/><rect x="55" y="46" width="10" height="56" fill="'+G+'"/><path d="M60 46C48 30 36 40 52 46ZM60 46C72 30 84 40 68 46Z" fill="none" stroke="'+G+'" stroke-width="4"/>';
+ if(k==="box")return g+'<rect x="26" y="58" width="68" height="42" rx="4" '+A+'/><rect x="22" y="44" width="76" height="18" rx="5" fill="'+dk+'"/><rect x="22" y="44" width="76" height="6" rx="3" fill="'+lt+'" opacity=".6"/><circle cx="60" cy="66" r="4" fill="'+G+'"/><path d="M34 80H86M34 88H86" stroke="'+dk+'" stroke-width="1.5" opacity=".5"/>';
+ if(k==="tray")return g+'<ellipse cx="60" cy="82" rx="46" ry="15" fill="'+dk+'"/><ellipse cx="60" cy="76" rx="46" ry="15" '+A+'/><ellipse cx="60" cy="76" rx="35" ry="10" fill="'+lt+'" opacity=".55"/><ellipse cx="60" cy="70" rx="9" ry="3.5" fill="#c4802f"/><path d="M60 50C54 58 54 66 60 68C66 66 66 58 60 50Z" fill="#ffb347"/><path d="M60 58C58 62 58 65 60 66C62 65 62 62 60 58Z" fill="#ffe08a"/>';
+ if(k==="pot")return g+'<path d="M36 62H84L77 102H43Z" '+A+'/><rect x="32" y="52" width="56" height="12" rx="4" fill="'+dk+'"/><ellipse cx="46" cy="40" rx="6" ry="14" fill="#4f9a4a" transform="rotate(-25 46 40)"/><ellipse cx="60" cy="34" rx="6" ry="16" fill="#3f8a3c"/><ellipse cx="74" cy="40" rx="6" ry="14" fill="#5aa955" transform="rotate(25 74 40)"/>';
+ if(k==="frame")return g+'<rect x="22" y="18" width="76" height="84" rx="5" fill="'+dk+'"/><rect x="29" y="25" width="62" height="70" rx="3" fill="'+cr+'"/><g fill="'+lt+'"><circle cx="60" cy="38" r="7"/><circle cx="60" cy="66" r="7"/><circle cx="46" cy="52" r="7"/><circle cx="74" cy="52" r="7"/></g><circle cx="60" cy="52" r="6" fill="'+G+'"/><path d="M40 84H80" stroke="'+dk+'" stroke-width="3" stroke-linecap="round"/>';
+ if(k==="table")return g+'<rect x="20" y="62" width="80" height="10" rx="3" '+A+'/><rect x="28" y="72" width="8" height="32" fill="'+dk+'"/><rect x="84" y="72" width="8" height="32" fill="'+dk+'"/><rect x="34" y="88" width="52" height="5" fill="'+dk+'" opacity=".8"/><rect x="40" y="38" width="22" height="24" rx="2" fill="'+lt+'"/><path d="M76 62V44Q76 36 86 36V62Z" fill="#4f9a4a"/>';
+ if(k==="board")return g+'<rect x="36" y="14" width="48" height="88" rx="22" '+A+'/><circle cx="60" cy="26" r="5" fill="'+cr+'"/><path d="M48 44Q60 50 72 44M48 60Q60 66 72 60M48 76Q60 82 72 76" stroke="'+dk+'" stroke-width="2" fill="none" opacity=".5"/>';
+ if(k==="game"){var q="";for(var i=0;i<4;i++)for(var j=0;j<4;j++)if((i+j)%2)q+='<rect x="'+(30+j*15)+'" y="'+(26+i*15)+'" width="15" height="15" fill="'+dk+'" opacity=".55"/>';return g+'<rect x="26" y="22" width="68" height="68" rx="5" '+A+'/>'+q+'<circle cx="52.5" cy="48.5" r="6" fill="#e8451e"/><circle cx="67.5" cy="78.5" r="6" fill="#2b1d12"/>'}
+ if(k==="figure")return g+'<rect x="34" y="88" width="52" height="12" rx="3" fill="'+dk+'"/><ellipse cx="60" cy="68" rx="22" ry="24" '+A+'/><circle cx="60" cy="38" r="15" '+A+'/><circle cx="43" cy="36" r="8" fill="'+lt+'"/><circle cx="77" cy="36" r="8" fill="'+lt+'"/><path d="M52 24L56 14L60 22L64 14L68 24Z" fill="'+G+'"/><circle cx="55" cy="38" r="2" fill="#2b1d12"/><circle cx="65" cy="38" r="2" fill="#2b1d12"/><path d="M60 42Q60 58 52 56" stroke="'+dk+'" stroke-width="4" fill="none" stroke-linecap="round"/>';
+ return g+'<ellipse cx="60" cy="100" rx="24" ry="6" fill="'+dk+'"/><rect x="55" y="54" width="10" height="46" '+A+'/><ellipse cx="60" cy="54" rx="20" ry="6" fill="'+lt+'"/><ellipse cx="60" cy="52" rx="14" ry="4" fill="'+dk+'"/><path d="M60 22C52 34 52 46 60 50C68 46 68 34 60 22Z" fill="#ffb347"/><path d="M60 32C57 38 57 44 60 46C63 44 63 38 60 32Z" fill="#ffe08a"/>'}
+function kind(x){var n=(x.n||"mandir").toLowerCase();
+ if(/mandir|temple|singhasan/.test(n))return"temple";
+ if(/gift|hamper|rakhi|keychain|bookmark/.test(n))return"gift";
+ if(/box|dabba|case/.test(n))return"box";
+ if(/thali|tray|bowl|salad|chai|prasad|coaster/.test(n)||(/plate/.test(n)&&!/name plate/.test(n)))return"tray";
+ if(/pot|planter|vase/.test(n))return"pot";
+ if(/frame|mirror|clock|name plate|jali|panel|wall hanging|visiting|card|mobile|magnet|\bom\b/.test(n))return"frame";
+ if(/shelf|rack|chowki|table|aasan|jhula|swing|bookends|desk/.test(n))return"table";
+ if(/board|spoon|belan|rolling|mortar|pestle|chopping|cheese/.test(n))return"board";
+ if(/chess|ludo|puzzle|game|tic tac|blocks|toy|truck|birds/.test(n))return"game";
+ if(/ganesh|murti|elephant|showpiece|gopal/.test(n))return"figure";
+ return"stand"}
+function artUri(x){var k=kind(x),v=x.id%4,st=x.id%3,key=k+v+st;if(_art[key])return _art[key];
+ var lt=WOODS[v][0],dk=WOODS[v][1];
+ var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+lt+'"/><stop offset="1" stop-color="'+dk+'"/></linearGradient><radialGradient id="g" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#fff4e0"/><stop offset="1" stop-color="#e9c99c"/></radialGradient></defs><rect width="120" height="120" fill="url(#g)"/>'+inner(k,st,lt,dk)+'</svg>';
+ return _art[key]="data:image/svg+xml,"+encodeURIComponent(s).replace(/'/g,"%27")}
+function seoT(t){document.title=t+" | "+(CFG.shop||"")}
+function dt(t){return new Date(t||Date.now()).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}
+function vEmbed(u){var m=u.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/),pl=u.match(/youtube\.com\/playlist\?list=([\w-]+)/);
+ if(pl)return'<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list='+pl[1]+'" loading="lazy" allowfullscreen allow="encrypted-media;picture-in-picture" title="video"></iframe>';
+ if(m)return'<iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'" loading="lazy" allowfullscreen allow="encrypted-media;picture-in-picture" title="video"></iframe>';
+ if(/\.(mp4|webm)(\?|#|$)/i.test(u))return'<video controls preload="metadata" playsinline src="'+esc(u)+'"></video>';
+ return'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">▶ Video</a>'}
+function vCards(L){return L.length?L.map(function(v){return'<div class="vc'+(/\/shorts\//.test(v.u)?' sh':'')+'"><div class="vf">'+vEmbed(v.u)+'</div><b>'+esc(v.t)+'</b></div>'}).join(""):[1,2,3].map(function(){return'<div class="vc"><div class="vf ph"><span>▶</span></div><b>Video jald aa raha hai</b></div>'}).join("")}
+function blogPosts(){return(CFG.blog||[]).filter(function(p){return p.on}).sort(function(a,b){return b.at-a.at})}
+function bCard(p){return'<a class="bc" href="#blog-'+p.id+'"><div class="bp" style="background:'+(p.img?"url('"+esc(p.img)+"') center/cover":bg({id:p.id+1,c:"mandir"}))+'"></div><div class="bq"><small>'+dt(p.at)+'</small><b>'+esc(p.t)+'</b><span>'+esc(p.d)+'</span></div></a>'}
+function renderBlog(id){var L=blogPosts(),p=id?L.filter(function(x){return x.id===id})[0]:null;
+ if(p){seoT(p.t);$("v-blog").innerHTML='<div class="pg"><p><a href="#blog">← Sab articles</a></p><h2>'+esc(p.t)+'</h2><p class="sm">'+dt(p.at)+'</p>'+(p.img?'<div class="bp big3" style="background:url(\''+esc(p.img)+'\') center/cover"></div>':"")+p.x.split(/\n\n+/).map(function(s){return"<p>"+esc(s).replace(/\n/g,"<br>")+"</p>"}).join("")+'<a class="btn" href="#home">Products dekhein</a> <a class="btn hl" href="#custom">✨ Custom mandir</a></div>';return}
+ $("v-blog").innerHTML='<div class="pg" style="max-width:1000px"><h2>Blog</h2><div class="bg3">'+(L.length?L.map(bCard).join(""):"<p>Abhi koi article nahi hai.</p>")+"</div></div>"}
+function renderVideos(){$("v-videos").innerHTML='<div class="pg" style="max-width:1000px"><h2>🎬 Videos</h2><div class="vg">'+vCards(CFG.videos||[])+'</div>'+(CFG.yt?'<p><a class="btn hl" href="'+esc(CFG.yt)+'" target="_blank" rel="noopener">▶ YouTube par channel dekhein</a></p>':'')+'</div>'}
+var CMPS=[["Amazon","https://www.amazon.in/s?k="],["Flipkart","https://www.flipkart.com/search?q="],["Meesho","https://www.meesho.com/search?q="],["Etsy","https://www.etsy.com/in-en/search?q="],["IndiaMART","https://dir.indiamart.com/search.mp?ss="]];
+function cmpMini(x){var h="";if(x.cmp&&x.cmp.length)h+='<table class="ct"><tr><th>Website</th><th>Price</th></tr><tr><td><b>Hum</b></td><td class="win">₹'+x.p.toLocaleString("en-IN")+"</td></tr>"+x.cmp.map(function(c){return"<tr><td>"+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">'+esc(c.s)+"</a>":esc(c.s))+"</td><td>₹"+c.p.toLocaleString("en-IN")+"</td></tr>"}).join("")+"</table>";
+ return h+'<p><a href="#compare-'+x.id+'">⚖️ Doosri sites se price compare karein</a></p>'}
+function renderCompare(pid){
+ var sel=P.map(function(x){return'<option value="'+x.id+'"'+(x.id===pid?" selected":"")+">"+esc(x.n)+" — ₹"+x.p+"</option>"}).join("");
+ var rows=P.filter(function(x){return x.cmp&&x.cmp.length}).map(function(x){var lo=x.cmp.reduce(function(m,c){return Math.min(m,c.p)},1e9),d=lo-x.p;return"<tr><td>"+esc(x.n)+"</td><td>₹"+x.p+"</td><td>₹"+lo+'</td><td class="'+(d>=0?"win":"lose")+'">'+(d>=0?"−":"+")+"₹"+Math.abs(d)+"</td></tr>"}).join("");
+ $("v-compare").innerHTML='<div class="pg" style="max-width:900px"><h2>⚖️ Price Compare</h2><p>Doosri websites par bhi dekhiye, phir yaha unki price hamari price se compare kijiye. Hum seedhi aur saaf price rakhte hain.</p><div class="box"><label>Product chunein</label><select id="cps">'+sel+'</select><div class="row2" id="cpl" data-nt="1"></div><label>Doosri website ka naam</label><input id="cpn" placeholder="jaise Amazon"><label>Unki price (₹)</label><input id="cpp" type="number" inputmode="numeric" placeholder="jaise 2500"><button class="btn" id="cpb">Compare karein</button><div id="cpr" data-nt="1" style="margin-top:12px"></div><div id="cpm" data-nt="1"></div></div>'+(rows?'<div class="box"><b>Hamari compared prices</b><table class="ct"><tr><th>Product</th><th>Hum</th><th>Sabse kam (doosre)</th><th>Fark</th></tr>'+rows+"</table></div>":"")+"</div>";
+ function cur(){return BY[+$("cps").value]}
+ function links(){var x=cur();$("cpl").innerHTML=CMPS.map(function(c){return'<a class="btn s2" target="_blank" rel="noopener" href="'+c[1]+encodeURIComponent(x.n.replace(/\(.*?\)/g,"").trim())+'">🔎 '+esc(c[0])+" "+T("par dekhein","check","पर देखें")+"</a>"}).join("");$("cpm").innerHTML=(x.cmp&&x.cmp.length)?cmpMini(x).replace(/<p>.*<\/p>/,""):""}
+ $("cps").onchange=links;links();
+ $("cpb").onclick=function(){var x=cur(),y=+$("cpp").value,nm=$("cpn").value.trim()||T("Doosri site","Other site","दूसरी साइट"),r=$("cpr");
+  if(!(y>0)){r.textContent=T("Unki price daalein.","Enter their price.","उनकी कीमत डालें।");return}
+  var d=y-x.p,pc=Math.round(Math.abs(d)/y*100),wa="https://wa.me/"+WA+"?text="+encodeURIComponent("Namaste! "+x.n+" ki price "+nm+" par ₹"+y+" dikh rahi hai. Aapki best price kya hogi?");
+  if(d>0)r.innerHTML='<span class="win">🎉 '+esc(T("Hamari price ₹"+d+" ("+pc+"%) kam hai.","Our price is ₹"+d+" ("+pc+"%) lower.","हमारी कीमत ₹"+d+" ("+pc+"%) कम है."))+"</span>";
+  else if(d===0)r.textContent=T("Dono price barabar hain. Hamari taraf se free support aur hamari galti par free repair bhi milta hai.","Both prices are equal. With us you also get free support and free repair if it is our fault.","दोनों कीमतें बराबर हैं। हमारे यहाँ मुफ़्त सपोर्ट और हमारी गलती पर मुफ़्त रिपेयर भी मिलता है।");
+  else r.innerHTML='<span class="lose">'+esc(T(nm+" par ₹"+(-d)+" kam hai.",nm+" is ₹"+(-d)+" cheaper.",nm+" पर ₹"+(-d)+" कम है."))+"</span> "+esc(T("Size, lakdi aur finish match karke compare karein. Hum custom size aur support dete hain. Best price ke liye puchhein:","Please compare size, wood and finish. We offer custom sizes and support. Ask us for our best price:","साइज़, लकड़ी और फिनिश मिलाकर तुलना करें। हम कस्टम साइज़ और सपोर्ट देते हैं। बेस्ट कीमत के लिए पूछें:"))+' <a class="btn g s2" target="_blank" href="'+wa+'">💬 WhatsApp</a>'}}
+// ---- voice guide ----
+var VS=window.SpeechRecognition||window.webkitSpeechRecognition,vrec=null,vspeak=true,vgreet=false;
+function vadd(who,t,acts){var l=$("vl"),d=document.createElement("div");d.className="vm "+who;d.textContent=t;(acts||[]).forEach(function(a){d.appendChild(document.createElement("br"));var b=document.createElement("button");b.className="chip";b.textContent=a[0];b.onclick=a[1];d.appendChild(b)});l.appendChild(d);l.scrollTop=l.scrollHeight}
+function vbot(hl,en,hi,acts){vadd("b",T(hl,en,hi),acts);if(vspeak&&window.speechSynthesis){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(LANG==="en"?en:hi);u.lang=LANG==="en"?"en-IN":"hi-IN";speechSynthesis.speak(u)}catch(e){}}}
+function go(h){return function(){$("vp").style.display="none";location.hash=h}}
+function vans(q){var l=q.toLowerCase();function h(r){return r.test(l)}
+ var WAB=[T("💬 WhatsApp","💬 WhatsApp","💬 व्हाट्सऐप"),function(){window.open("https://wa.me/"+WA,"_blank")}];
+ if(h(/^(hi|hello|hey|namaste|namaskar)\b|नमस्ते/))return vbot("Namaste! Main aapka virtual guide hu. Mandir, price, delivery ya custom order ke baare me puchhiye.","Hello! I am your virtual guide. Ask me about temples, prices, delivery or custom orders.","नमस्ते! मैं आपका वर्चुअल गाइड हूँ। मंदिर, कीमत, डिलीवरी या कस्टम ऑर्डर के बारे में पूछिए।");
+ if(h(/refund|replace|return|exchange|wapas|paise|रिफंड|रिप्लेस|वापस/))return vbot("Jin products par ‘No refund / replacement’ likha hota hai unpar refund nahi hota. Hamari galti se kharab ya galat aaye to hum free theek karte hain. Poori jaankari T&C me hai.","Products marked ‘No refund / replacement’ are not refundable. If something is faulty or wrong because of us, we fix it for free. Full details are in the T&C.","जिन प्रोडक्ट पर ‘No refund / replacement’ लिखा है उन पर रिफंड नहीं होता। हमारी गलती से खराब या गलत आए तो हम मुफ़्त ठीक करते हैं। पूरी जानकारी T&C में है।",[[T("T&C kholein","Open T&C","T&C खोलें"),go("terms")]]);
+ if(h(/deliver|shipping|kitne din|kab tak|courier|डिलीवरी|पहुँच|पहुंच/))return vbot("Poore India me delivery hoti hai. Mandir order par banta hai, isliye banne aur delivery ka samay size aur design ke hisaab se hota hai, jo order confirm karte waqt bataya jata hai.","We deliver across India. Temples are made to order, so the making and delivery time depends on size and design, and is shared when you confirm the order.","पूरे भारत में डिलीवरी होती है। मंदिर ऑर्डर पर बनता है, इसलिए बनने और डिलीवरी का समय साइज़ और डिज़ाइन के हिसाब से होता है, जो ऑर्डर कन्फर्म करते समय बताया जाता है।");
+ if(h(/custom|customi|apni pasand|banwa|banva|design|photo|कस्टम|बनवा/))return vbot("Haan, hum order par aapki pasand ka mandir banate hain. Apni photo ya idea upload karein, hum design aur price bhejenge.","Yes, we make temples to order. Upload your photo or idea and we will send a design and price.","हाँ, हम ऑर्डर पर आपकी पसंद का मंदिर बनाते हैं। अपनी फोटो या आइडिया अपलोड करें, हम डिज़ाइन और कीमत भेजेंगे।",[[T("📸 Custom page","📸 Custom page","📸 कस्टम पेज"),go("custom")]]);
+ if(h(/offer|discount|chhoot|chhut|sale|ऑफर|छूट/))return vbot("Abhi ke offers: "+OFFERS.join(". "),"Current offers: "+OFFERS.join(". "),"अभी के ऑफर: "+OFFERS.join("। "));
+ if(h(/compare|tulna|amazon|flipkart|meesho|तुलना/))return vbot("Price compare page par aap doosri sites se hamari price compare kar sakte hain.","On the price compare page you can compare our price with other sites.","प्राइस कम्पेयर पेज पर आप दूसरी साइट्स से हमारी कीमत की तुलना कर सकते हैं।",[[T("⚖️ Compare kholein","⚖️ Open compare","⚖️ तुलना खोलें"),go("compare")]]);
+ if(h(/payment|pay|upi|bank|bhugtan|पेमेंट|भुगतान/))return vbot("Order WhatsApp par confirm hota hai, phir UPI ya bank transfer se payment hota hai.","Orders are confirmed on WhatsApp, then you pay by UPI or bank transfer.","ऑर्डर व्हाट्सऐप पर कन्फर्म होता है, फिर UPI या बैंक ट्रांसफर से पेमेंट होता है।");
+ if(h(/contact|whatsapp|call|number|support|sampark|संपर्क|सपोर्ट/))return vbot("Aap hamari support team se WhatsApp par baat kar sakte hain.","You can talk to our support team on WhatsApp.","आप हमारी सपोर्ट टीम से व्हाट्सऐप पर बात कर सकते हैं।",[WAB]);
+ if(h(/wood|lakdi|lakadi|material|sheesham|teak|लकड़ी/)&&!h(/under|below|tak|price|₹|\d{3,}/))return vbot("Hum sheesham, teak, aam aur neem ki lakdi use karte hain. Har product ke description me lakdi ka naam likha hota hai.","We use sheesham, teak, mango and neem wood. The wood name is written in each product description.","हम शीशम, सागौन, आम और नीम की लकड़ी इस्तेमाल करते हैं। हर प्रोडक्ट के विवरण में लकड़ी का नाम लिखा होता है।");
+ if(h(/size|kitna bada|inch|साइज़|साइज/)&&!h(/under|below|tak|price|₹|\d{3,}/))return vbot("12 inch chhoti jagah ke liye, 18 se 24 inch aam ghar ke liye, aur 30 se 36 inch bade pooja kone ke liye theek rehta hai.","12 inch suits small spaces, 18 to 24 inch suits average homes, and 30 to 36 inch suits large puja corners.","12 इंच छोटी जगह के लिए, 18 से 24 इंच आम घर के लिए, और 30 से 36 इंच बड़े पूजा कोने के लिए ठीक रहता है।");
+ if(h(/video|वीडियो/))return vbot("Videos page par hamare videos dekh sakte hain.","You can watch our videos on the videos page.","आप वीडियो पेज पर हमारे वीडियो देख सकते हैं।",[[T("🎬 Videos","🎬 Videos","🎬 वीडियो"),go("videos")]]);
+ if(h(/blog|article|लेख/))return vbot("Blog me mandir aur lakdi ke baare me kaam ki baatein hain.","Our blog has useful tips about temples and wood.","ब्लॉग में मंदिर और लकड़ी के बारे में काम की बातें हैं।",[[T("📰 Blog","📰 Blog","📰 ब्लॉग"),go("blog")]]);
+ var R=smart(q);
+ if(R.toks.length||R.mx||R.mn){var L=P.filter(R.ok).sort(function(a,b){return a.p-b.p});
+  if(L.length){var top=L.slice(0,3).map(function(x){return x.n+" ₹"+x.p}).join(", ");
+   return vbot(L.length+" products mile. Sabse kam price wale: "+top+".",L.length+" products found. Lowest priced: "+top+".",L.length+" प्रोडक्ट मिले। सबसे कम कीमत वाले: "+top+"।",[[T("Sab dekhein","Show all","सब देखें"),function(){$("vp").style.display="none";setQ(q)}]])}}
+ vbot("Maaf kijiye, ye mujhe samajh nahi aaya. Aap mandir ka naam ya budget bolein, jaise ‘mandir 5000 se kam’. Ya support se WhatsApp par baat karein.","Sorry, I did not get that. Say a product name or budget, like ‘temple under 5000’. Or talk to support on WhatsApp.","माफ़ कीजिए, यह मुझे समझ नहीं आया। मंदिर का नाम या बजट बोलिए, जैसे ‘मंदिर 5000 से कम’। या सपोर्ट से व्हाट्सऐप पर बात करें।",[WAB])}
+function vask(t){t=String(t||"").trim();if(!t)return;vadd("u",t);$("vt").value="";vans(t)}
+function vInit(){
+ var Q=[["mandir 5000 se kam","temple under 5000","मंदिर 5000 से कम"],["custom mandir","custom temple","कस्टम मंदिर"],["delivery kitne din?","how long is delivery?","डिलीवरी कितने दिन?"],["refund policy","refund policy","रिफंड पॉलिसी"]];
+ function chips(){$("vq").innerHTML=Q.map(function(q){var t=T(q[0],q[1],q[2]);return'<button class="chip" data-q="'+esc(t)+'">'+esc(t)+"</button>"}).join("");[].forEach.call($("vq").querySelectorAll("[data-q]"),function(b){b.onclick=function(){vask(b.dataset.q)}})}
+ chips();$("lang").addEventListener("change",chips);
+ $("vb").onclick=function(){var p=$("vp");p.style.display=p.style.display==="flex"?"none":"flex";if(p.style.display==="flex"&&!vgreet){vgreet=true;vans("hello")}};
+ $("vx").onclick=function(){$("vp").style.display="none";try{speechSynthesis.cancel()}catch(e){}};
+ $("vsp").onclick=function(){vspeak=!vspeak;this.textContent=vspeak?"🔊":"🔇";if(!vspeak)try{speechSynthesis.cancel()}catch(e){}};
+ $("vgo").onclick=function(){vask($("vt").value)};$("vt").onkeydown=function(e){if(e.key==="Enter")vask(this.value)};
+ $("vmic").onclick=function(){
+  if(!VS){vadd("b",T("Is browser me mic support nahi hai. Chrome use karein ya likhkar puchhein.","Mic is not supported in this browser. Use Chrome or type your question.","इस ब्राउज़र में माइक सपोर्ट नहीं है। Chrome इस्तेमाल करें या लिखकर पूछें।"));return}
+  try{speechSynthesis.cancel();if(vrec)vrec.abort()}catch(e){}
+  vrec=new VS();vrec.lang=LANG==="en"?"en-IN":"hi-IN";vrec.interimResults=false;
+  vrec.onstart=function(){$("vmic").classList.add("on")};vrec.onend=function(){$("vmic").classList.remove("on")};
+  vrec.onresult=function(e){vask(e.results[0][0].transcript)};
+  vrec.onerror=function(){vadd("b",T("Mic nahi chal paya (permission check karein).","Could not use the mic (check permission).","माइक नहीं चल पाया (अनुमति जाँचें)।"))};
+  try{vrec.start()}catch(e){}}}
+
+
+// ===== cart details + leads + pavitra dhwani =====
+function same0(d){return/^(\d)\1+$/.test(d)}
+function phoneOK(c,cc,n){var d=String(n||"").replace(/\D/g,"");
+ if(c==="IN"){if(d.length===12&&d.slice(0,2)==="91")d=d.slice(2);else if(d.length===11&&d[0]==="0")d=d.slice(1);return/^[6-9]\d{9}$/.test(d)&&!same0(d)?"91"+d:null}
+ cc=String(cc||"").replace(/\D/g,"");return cc.length>=1&&cc.length<=3&&d.length>=6&&d.length<=12&&!same0(d)?cc+d:null}
+var LID=0,_lt=null;try{LID=+localStorage.getItem("lg_lead")||0}catch(e){}
+function setPH(el,t){el._p=t;el.setAttribute("placeholder",conv(t))}
+function sendLead(stage){var items=Object.keys(cart).map(function(i){return{id:+i,q:cart[i],o:COPT[i]||""}});
+ return fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:LID,name:$("nm").value.trim(),country:$("cty").value==="IN"?"IN":"OT",cc:$("ccd").value,phone:$("ph").value,city:$("ct").value.trim(),pin:$("pn").value.trim(),address:$("ad").value.trim(),items:items,stage:stage,src:"cart"})})
+ .then(function(r){return r.json()}).then(function(j){if(j.id){LID=j.id;try{localStorage.setItem("lg_lead",LID)}catch(e){}}return j})}
+function phoneUI(){var c=$("cty").value,v=$("ph").value.trim(),ok=phoneOK(c,$("ccd").value,v),h=$("phn");
+ $("ph").classList.toggle("bad",!!v&&!ok);h.style.color=ok?"#1b7a2f":"#b3261e";
+ h.textContent=!v?"":ok?T("✓ Number sahi hai","✓ Number looks good","✓ नंबर सही है"):(c==="IN"?T("10 digit ka mobile number daalein (6, 7, 8 ya 9 se shuru)","Enter a 10-digit mobile number (starting with 6, 7, 8 or 9)","10 अंकों का मोबाइल नंबर डालें (6, 7, 8 या 9 से शुरू)"):T("Country code aur sahi number daalein","Enter the country code and a valid number","कंट्री कोड और सही नंबर डालें"));
+ clearTimeout(_lt);if(ok)_lt=setTimeout(function(){sendLead("cart").catch(function(){})},900)}
+function ctyUI(){var o=$("cty").value==="OT";$("ccd").style.display=o?"":"none";setPH($("ph"),o?"Phone number":"Mobile number");setPH($("pn"),o?"ZIP / Postal code":"Pincode");phoneUI()}
+function cartInit(){
+ $("cty").onchange=ctyUI;$("ccd").oninput=phoneUI;$("ph").oninput=phoneUI;
+ $("ord").onclick=function(){
+  var k=Object.keys(cart).filter(function(i){return BY[i]}),e=$("lerr");
+  if(!k.length){alert(T("Pehle cart me product daalein.","Please add a product to the cart first.","पहले कार्ट में प्रोडक्ट डालें।"));return}
+  var c=$("cty").value,nm=$("nm").value.trim(),ph=phoneOK(c,$("ccd").value,$("ph").value),ct=$("ct").value.trim(),pn=$("pn").value.trim(),ad=$("ad").value.trim(),er=[];
+  if(nm.length<2)er.push(T("naam","name","नाम"));
+  if(!ph)er.push(T("sahi mobile number","valid mobile number","सही मोबाइल नंबर"));
+  if(ct.length<2)er.push(T("shehar","city","शहर"));
+  if(c==="IN"?!/^[1-9]\d{5}$/.test(pn):pn.length<3)er.push(c==="IN"?T("6 digit pincode","6-digit pincode","6 अंकों का पिनकोड"):T("ZIP code","ZIP code","ZIP कोड"));
+  if(ad.length<8)er.push(T("poora address","full address","पूरा पता"));
+  e.style.color="#b3261e";
+  if(er.length){e.textContent=T("Kripya daalein: ","Please enter: ","कृपया डालें: ")+er.join(", ");return}
+  sendLead("ordered").catch(function(){});
+  var t=0,m="Namaste! Mujhe order karna hai:\n";
+  k.forEach(function(i){var x=BY[i];t+=x.p*cart[i];m+="• "+x.n+" × "+cart[i]+" = ₹"+x.p*cart[i]+(x.from?" (shuruaati)":"")+"\n"+(COPT[i]?"   ("+COPT[i]+")\n":"")});
+  m+="\nTotal: ₹"+t+"\nNaam: "+nm+"\nMobile: +"+ph+"\nShehar: "+ct+" ("+pn+")\nAddress: "+ad;
+  e.style.color="#1b7a2f";e.textContent=T("✓ Aapki details hume mil gayi hain. WhatsApp khulega.","✓ We have received your details. WhatsApp will open.","✓ आपकी जानकारी हमें मिल गई है। व्हाट्सऐप खुलेगा।");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank")}}
+// ---- pavitra dhwani: temple bell + flute + soft drone (made in the browser, no audio files) ----
+var AC=null,MG=null,SNDON=false,_sp=null,_drone=null;
+function actx(){if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;AC=new C();MG=AC.createGain();MG.gain.value=.55;
+ var dl=AC.createDelay(1.5),fb=AC.createGain(),wet=AC.createGain();dl.delayTime.value=.42;fb.gain.value=.38;wet.gain.value=.4;
+ MG.connect(AC.destination);MG.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);wet.connect(AC.destination)}return AC}
+function bell(vol,f0){var c=actx();if(!c)return;var t=c.currentTime,f=f0||(380+Math.random()*30);
+ [[1,1,5.5],[1.004,.6,5],[2.01,.5,4],[2.76,.45,3.2],[4.07,.25,2.2],[5.4,.18,1.6],[8.93,.08,1]].forEach(function(p){var o=c.createOscillator(),g=c.createGain();o.type="sine";o.frequency.value=f*p[0];
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*p[1]*.45,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+p[2]);o.connect(g);g.connect(MG);o.start(t);o.stop(t+p[2]+.1)})}
+function flute(f,d,vol){var c=actx();if(!c)return;var t=c.currentTime,o=c.createOscillator(),g=c.createGain(),v=c.createOscillator(),vg=c.createGain(),lp=c.createBiquadFilter(),o2=c.createOscillator(),g2=c.createGain();
+ o.type="sine";o.frequency.value=f;v.frequency.value=5.2;vg.gain.value=f*.006;v.connect(vg);vg.connect(o.frequency);
+ o2.type="triangle";o2.frequency.value=f*2;g2.gain.value=.1;o2.connect(g2);g2.connect(g);
+ lp.type="lowpass";lp.frequency.value=2400;
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.28);g.gain.setValueAtTime(vol,t+Math.max(.3,d-.3));g.gain.linearRampToValueAtTime(0,t+d+.7);
+ o.connect(g);g.connect(lp);lp.connect(MG);var e=t+d+.8;[o,v,o2].forEach(function(n){n.start(t);n.stop(e)})}
+function phrase(){var S=[392,440,523.25,587.33,659.25,783.99,880,1046.5],n=4+Math.floor(Math.random()*3),i=2+Math.floor(Math.random()*3),t=0;
+ for(var k=0;k<n;k++){(function(f,at,dur){setTimeout(function(){if(SNDON)flute(f,dur,.07)},at)})(S[i],t,.9+Math.random()*.9);t+=1300+Math.random()*700;i=Math.max(0,Math.min(S.length-1,i+Math.floor(Math.random()*5)-2))}}
+function droneOn(){var c=actx();if(!c||_drone)return;var g=c.createGain(),a=c.createOscillator(),b=c.createOscillator(),l=c.createOscillator(),lg=c.createGain();
+ g.gain.value=.018;a.frequency.value=130.81;b.frequency.value=196;a.type=b.type="sine";l.frequency.value=.12;lg.gain.value=.008;l.connect(lg);lg.connect(g.gain);a.connect(g);b.connect(g);g.connect(MG);[a,b,l].forEach(function(n){n.start()});_drone=[a,b,l]}
+function droneOff(){if(_drone){_drone.forEach(function(n){try{n.stop()}catch(e){}});_drone=null}}
+function sndLoop(){clearTimeout(_sp);_sp=setTimeout(function(){if(!SNDON)return;phrase();if(Math.random()<.6)setTimeout(function(){if(SNDON)bell(.35)},7000);sndLoop()},11000+Math.random()*8000)}
+function sndOn(){var c=actx();if(!c)return;if(c.resume)c.resume();SNDON=true;try{localStorage.setItem("lg_snd","1")}catch(e){}
+ $("snd").classList.add("on");MG.gain.cancelScheduledValues(c.currentTime);MG.gain.setValueAtTime(.0001,c.currentTime);MG.gain.linearRampToValueAtTime(.55,c.currentTime+2);
+ droneOn();bell(.55);setTimeout(function(){if(SNDON)bell(.5,400)},1800);setTimeout(function(){if(SNDON)phrase()},4200);sndLoop()}
+function sndOff(){SNDON=false;try{localStorage.setItem("lg_snd","0")}catch(e){}$("snd").classList.remove("on");clearTimeout(_sp);
+ if(AC){MG.gain.cancelScheduledValues(AC.currentTime);MG.gain.setValueAtTime(MG.gain.value,AC.currentTime);MG.gain.linearRampToValueAtTime(.0001,AC.currentTime+.8);setTimeout(droneOff,900)}}
+function chime(){if(SNDON)bell(.22,740)}
+function sndInit(){var pref=null;try{pref=localStorage.getItem("lg_snd")}catch(e){}
+ $("snd").onclick=function(){$("sndh").style.display="none";SNDON?sndOff():sndOn()};
+ $("sndh").onclick=function(){this.style.display="none"};
+ if(pref==="1"){document.addEventListener("pointerdown",function f(){document.removeEventListener("pointerdown",f);if(!SNDON)sndOn()},{once:true})}
+ else if(pref===null){$("sndh").style.display="block";setTimeout(function(){$("sndh").style.display="none"},9000)}
+ document.addEventListener("visibilitychange",function(){if(!AC)return;if(document.hidden)AC.suspend();else if(SNDON)AC.resume()})}
+
+
+// ===== v5: buy-now, lead popup, offers bar =====
+function flash(b){if(b._f)return;b._f=1;var o=b.innerHTML;b.textContent="✓ Add ho gaya";setTimeout(function(){b.innerHTML=o;b._f=0},1300)}
+function buyNow(i){add(i,1);$("drawer").classList.add("open")}
+function topTick(){var t=$("topbar");if(!t||!OFFERS.length)return;t.textContent=OFFERS[(window._ti=((window._ti||0)+1)%OFFERS.length)]}
+
+
+// ===== v6: nav, options for made-to-order, offer popup =====
+var COPT={},TE=["🎁","✨","🎉","🛕"],TS=["Touch me!","Surprise!","Tap karo!","Gift hai!"];
+try{COPT=JSON.parse(localStorage.getItem("lg_copt")||"{}")}catch(e){}
+function buildNav(){var h='<a href="#home">Home</a>';Object.keys(CAT).forEach(function(k){if(k!=="custom")h+='<a href="#" data-c="'+k+'">'+CAT[k][0]+'</a>'});
+ h+='<a href="#custom" class="hl">✨ Custom</a><a href="#compare">Compare</a><a href="#videos">Videos</a><a href="#blog">Blog</a><a href="#about">About</a><a href="#contact">Contact</a>';$("cn").innerHTML=h;
+ [].forEach.call($("cn").querySelectorAll("[data-c]"),function(a){a.onclick=function(e){e.preventDefault();cat=a.dataset.c;chips();draw();if(location.hash&&location.hash!=="#home")location.hash="home";setTimeout(function(){$("chips").scrollIntoView({behavior:"smooth"})},80)}});
+ $("cn").querySelector('a[href="#home"]').onclick=function(e){e.preventDefault();cat="all";chips();draw();location.hash="home";window.scrollTo(0,0)}}
+function optsUI(x){if(!x.madeToOrder&&x.c!=="mandir")return"";
+ var sz=["12 inch","18 inch","24 inch","30 inch","36 inch","Custom size"],wd=["Sheesham","Teak","Mango","Neem","Aap suggest karein"],fn=["Natural polish","Dark walnut","Golden touch","Painted (rang bataiyen)"],m=(x.n.match(/\((\d+ inch)\)/)||[])[1];
+ function sel(id,a,d){return'<select id="'+id+'">'+a.map(function(o){return"<option"+(o===d?" selected":"")+">"+o+"</option>"}).join("")+"</select>"}
+ return'<div class="box optb"><b>🛠️ Apni pasand chunein</b><div class="og"><label>Size</label>'+sel("osz",sz,m)+'<label>Lakdi</label>'+sel("owd",wd)+'<label>Finish</label>'+sel("ofn",fn)+'</div><textarea id="onote" rows="2" placeholder="Koi khaas requirement (naap, design, rang…)"></textarea><p class="sm">Ye mandir aapke order par banta hai. Final price size, lakdi aur finish ke hisaab se confirm hoti hai.</p></div>'}
+function saveOpt(x){if(!$("osz"))return;COPT[x.id]=[$("osz").value,$("owd").value,$("ofn").value,$("onote").value.trim()].filter(Boolean).join(" · ");try{localStorage.setItem("lg_copt",JSON.stringify(COPT))}catch(e){}}
+function waLink(m){return"https://wa.me/"+WA+"?text="+encodeURIComponent(m)}
+function offMsg(){var p=CFG.offerPct||10;return T("Namaste! Mujhe wooden temple par "+p+"% ki chhoot ka offer chahiye.","Hello! I would like the "+p+"% wooden temple offer.","नमस्ते! मुझे वुडन टेम्पल पर "+p+"% छूट का ऑफर चाहिए।")}
+function showLP(){var p=CFG.offerPct||10;
+ $("lph3").textContent=T("🎉 Badhai ho!","🎉 Congratulations!","🎉 बधाई हो!");
+ $("lpsub").textContent=T("Aapko wooden temple par "+p+"% tak ki chhoot mil sakti hai. Offer paane ke liye apna mobile number daalein.","You can get up to "+p+"% off on a wooden temple. Enter your mobile number to claim the offer.","आपको वुडन टेम्पल पर "+p+"% तक की छूट मिल सकती है। ऑफर पाने के लिए अपना मोबाइल नंबर डालें।");
+ $("lpo").innerHTML=OFFERS.slice(0,3).map(function(t){return"<li>"+esc(t)+"</li>"}).join("");$("lp").style.display="flex";if(window.tr)tr()}
+function popInit(){
+ var seen=0,done=0;try{seen=+localStorage.getItem("lg_pop")||0;done=+localStorage.getItem("lg_popd")||0}catch(e){}
+ if(LID||(done&&Date.now()-done<2592e6)||(seen&&Date.now()-seen<864e5))return;
+ var tries=0;(function show(){
+  var busy=$("drawer").classList.contains("open")||$("vp").style.display==="flex"||$("lp").style.display==="flex"||!alive&&0||/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).nodeName||"");
+  if(busy&&tries++<4)return void setTimeout(show,9000);
+  if(!busy)showLP()})()}
+function setUp5(){
+ function ctyU(){var o=$("lcty").value==="OT";$("lccd").style.display=o?"":"none";setPH($("lph"),o?"Phone number":"Mobile number")}
+ function msgU(){var ok=phoneOK($("lcty").value,$("lccd").value,$("lph").value),v=$("lph").value.trim();$("lph").classList.toggle("bad",!!v&&!ok);var n=$("lpn");n.style.color=ok?"#1b7a2f":"#b3261e";n.textContent=!v?"":ok?T("✓ Number sahi hai","✓ Number looks good","✓ नंबर सही है"):T("Sahi mobile number daalein","Enter a valid mobile number","सही मोबाइल नंबर डालें")}
+ function close(){$("lp").style.display="none";try{localStorage.setItem("lg_pop",Date.now())}catch(e){}}
+ $("lcty").onchange=function(){ctyU();msgU()};$("lccd").oninput=msgU;$("lph").oninput=msgU;
+ $("lpx").onclick=close;$("lp").onclick=function(e){if(e.target===this)close()};
+ $("lpw").onclick=function(e){e.preventDefault();window.open(waLink(offMsg()),"_blank");close()};
+ $("lpg").onclick=function(){
+  var c=$("lcty").value,ph=phoneOK(c,$("lccd").value,$("lph").value),n=$("lpn");
+  if(!ph){n.style.color="#b3261e";n.textContent=T("Sahi mobile number daalein","Enter a valid mobile number","सही मोबाइल नंबर डालें");return}
+  $("lpg").disabled=true;
+  window.open(waLink(offMsg()+"\nMera number: +"+ph+($("lnm").value.trim()?"\nNaam: "+$("lnm").value.trim():"")),"_blank");
+  fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:LID,name:$("lnm").value.trim(),country:c==="IN"?"IN":"OT",cc:$("lccd").value,phone:$("lph").value,items:Object.keys(cart).map(function(i){return{id:+i,q:cart[i],o:COPT[i]||""}}),stage:"cart",src:"popup"})})
+  .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error);return j})})
+  .then(function(j){LID=j.id;try{localStorage.setItem("lg_lead",LID);localStorage.setItem("lg_popd",Date.now())}catch(e){}
+   $("ph").value=$("lph").value;$("cty").value=c;$("ccd").value=$("lccd").value;$("nm").value=$("nm").value||$("lnm").value;
+   n.style.color="#1b7a2f";n.textContent=T("🙏 Dhanyavaad! Aapka offer WhatsApp par aa raha hai.","🙏 Thank you! Your offer is on its way on WhatsApp.","🙏 धन्यवाद! आपका ऑफर व्हाट्सऐप पर आ रहा है।");setTimeout(function(){$("lp").style.display="none"},2600)})
+  .catch(function(e){$("lpg").disabled=false;n.style.color="#b3261e";n.textContent=e.message||"Error"})};
+ $("topbar").onclick=showLP;topTick();setInterval(topTick,4500);setTimeout(popInit,6000)}
+
+fetch("/api/bootstrap").then(function(r){return r.json()}).then(function(a){
+ P=a.products;P.forEach(function(x){BY[x.id]=x});CFG=a.cfg||{};WA=CFG.wa||"";
+ if(CFG.offers&&CFG.offers.length)OFFERS=CFG.offers;
+ $("cwa").href="https://wa.me/"+WA;
+ if(window.__PID)location.hash="product-"+window.__PID;
+ chips();draw();cartUI();renderHome();buildNav();route();initUI();vInit();cartInit();sndInit();setUp5();if(CFG.yt)$("ytl").href=CFG.yt
+}).catch(function(){$("g").innerHTML='<p style="grid-column:1/-1;text-align:center">Products load nahi ho paye. Page refresh karein.</p>'});
+</script>
+</body>
+</html>
