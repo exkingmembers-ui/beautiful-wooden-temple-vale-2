@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin – Beautiful Wooden Temple Vale</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f6f1ea;color:#2b1d12}
+header{background:#7d3c12;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;background:#fff;border-bottom:1px solid #e5d6c4;position:sticky;top:0;z-index:5}
+.tabs button{background:#f3e6d4;color:#7d3c12}.tabs button.on{background:#a4521d;color:#fff}
+main{max-width:1000px;margin:auto;padding:16px}
+.box{background:#fff;border:1px solid #e5d6c4;border-radius:14px;padding:16px;margin-bottom:16px}
+input,select,textarea{width:100%;padding:10px;border:1px solid #d9c7b2;border-radius:10px;font:inherit;margin:4px 0 10px;background:#fff;color:inherit}
+label{font-size:13px;color:#7a6552}
+button{background:#a4521d;color:#fff;border:0;border-radius:10px;padding:9px 14px;font:inherit;cursor:pointer}
+button.o{background:transparent;color:#a4521d;border:1px solid #a4521d}button.r{background:#b3261e}button.s{padding:5px 9px;font-size:13px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:640px){.g2{grid-template-columns:1fr}}
+.chk{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 12px}.chk label{display:flex;align-items:center;gap:6px;color:#2b1d12;font-size:14px}.chk input{width:auto;margin:0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid #eee3d3;text-align:left;vertical-align:middle}
+.th{width:44px;height:44px;border-radius:8px;background:#d9a066 center/cover;display:flex;align-items:center;justify-content:center}
+.tag{font-size:11px;background:#eee;border-radius:8px;padding:2px 7px;margin-left:3px;white-space:nowrap}
+.msg{padding:8px 12px;border-radius:10px;margin-bottom:10px;font-size:14px}.ok{background:#e3f4e6}.er{background:#fde4e2}
+#login{max-width:340px;margin:60px auto}.scroll{overflow-x:auto}
+.blk{border:1px solid #e5d6c4;border-radius:12px;padding:12px;margin-bottom:10px;background:#fffaf4}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grow{flex:1;min-width:140px}
+.req{display:flex;gap:12px;flex-wrap:wrap;border-bottom:1px solid #eee3d3;padding:12px 0}.req .im{width:90px;height:90px;border-radius:10px;background:#eee center/cover;flex:none}
+.sm{font-size:12px;color:#7a6552}
+</style>
+</head>
+<body>
+<div id="login" class="box" style="display:none">
+  <h2 style="margin-top:0">🛕 Admin Login</h2>
+  <label>Password</label><input id="pw" type="password" autocomplete="current-password">
+  <button id="lg">Login</button>
+  <div id="le" class="msg er" style="display:none;margin-top:10px"></div>
+</div>
+
+<div id="app" style="display:none">
+<header><b>🛕 Admin Panel</b><span><button class="o" style="color:#fff;border-color:#fff" id="lo">Logout</button></span></header>
+<div class="tabs" id="tabs">
+  <button data-t="products" class="on">📦 Products</button><button data-t="home">🏠 Home page</button><button data-t="leads">📞 Leads <span id="lc"></span></button><button data-t="media">🎬 Videos &amp; Blog</button><button data-t="requests">📸 Custom requests <span id="rc"></span></button><button data-t="seo">🔎 SEO</button><button data-t="settings">⚙️ Settings</button>
+</div>
+<main>
+<div id="m"></div>
+
+<section id="t-products">
+  <div class="box">
+    <h3 style="margin-top:0" id="ft">Naya product jodein</h3>
+    <input type="hidden" id="fid">
+    <div class="g2">
+      <div><label>Product ka naam</label><input id="fn" maxlength="120"></div>
+      <div><label>Category</label><select id="fc"><option value="mandir">Wooden Mandir</option><option value="pooja">Pooja Items</option><option value="decor">Home Decor</option><option value="kitchen">Kitchen &amp; Serving</option><option value="gifts">Gifts &amp; Toys</option><option value="custom">Custom / Made to Order</option></select></div>
+      <div><label>Price (₹)</label><input id="fp" type="number" min="1"></div>
+      <div><label>Photo (gallery se chunein)</label><input id="ff" type="file" accept="image/*"></div>
+    </div>
+    <label>Description</label><textarea id="fd" rows="2" maxlength="300"></textarea>
+    <label>Photo ka link (upload karne par apne aap bhar jata hai)</label><input id="fi" placeholder="/uploads/... ya https://...">
+    <div class="chk">
+      <label><input id="ftr" type="checkbox"> 🔥 Trending slider me dikhayein</label>
+      <label><input id="ffe" type="checkbox"> ⭐ Featured (khaas products)</label>
+      <label><input id="fnr" type="checkbox"> 🚫 Refund / replacement nahi</label>
+      <label><input id="fmo" type="checkbox"> 🛠️ Made to order</label>
+      <label><input id="ffr" type="checkbox"> Price “se shuru” (starting price)</label>
+      <label><input id="fh" type="checkbox"> 👁️ Website par chhupayein</label>
+    </div>
+    <details><summary style="cursor:pointer">⚖️ Doosri websites par price (customer ko compare dikhane ke liye)</summary>
+      <p class="sm">Sirf wahi price daalein jo aapne khud check ki ho. Website ka naam, price aur (optional) link.</p>
+      <div class="row"><input class="grow" id="c1s" placeholder="Website (jaise Amazon)"><input class="grow" id="c1p" type="number" placeholder="Price ₹"><input class="grow" id="c1u" placeholder="https:// link (optional)"></div>
+      <div class="row"><input class="grow" id="c2s" placeholder="Website"><input class="grow" id="c2p" type="number" placeholder="Price ₹"><input class="grow" id="c2u" placeholder="https:// link"></div>
+      <div class="row"><input class="grow" id="c3s" placeholder="Website"><input class="grow" id="c3p" type="number" placeholder="Price ₹"><input class="grow" id="c3u" placeholder="https:// link"></div>
+    </details><br>
+    <details><summary style="cursor:pointer">🔎 Is product ka SEO (khud badal sakte hain, ya SEO tab me auto banayein)</summary>
+      <label>SEO title</label><input id="st" maxlength="70"><label>Meta description</label><textarea id="sd" rows="2" maxlength="170"></textarea><label>Keywords</label><input id="sk" maxlength="220">
+    </details><br>
+    <button id="fs">Save karein</button> <button class="o" id="fr">Naya / Reset</button>
+  </div>
+  <div class="box">
+    <h3 style="margin-top:0">Products (<span id="cnt">0</span>)</h3>
+    <input id="q" placeholder="Search karein…">
+    <div class="scroll"><table><thead><tr><th></th><th>Naam</th><th>Category</th><th>Price</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+  </div>
+</section>
+
+<section id="t-home" style="display:none">
+  <div class="box"><h3 style="margin-top:0">Home page ka top (hero)</h3>
+    <label>Bada heading</label><input id="hh"><label>Chhota text</label><input id="hs">
+    <div class="g2"><div><label>Pehla button</label><input id="hb1"></div><div><label>Doosra button (highlight)</label><input id="hb2"></div></div>
+  </div>
+  <div class="box"><h3 style="margin-top:0">Home page ke sections</h3>
+    <p class="sm">Upar se neeche isi order me dikhenge. Trending, Custom aur Featured sections ko on/off ya upar neeche kar sakte hain, aur apne banner ya text section jod sakte hain.</p>
+    <div id="blocks"></div>
+    <button class="o" id="addb">+ Banner jodein</button> <button class="o" id="addt">+ Text section jodein</button>
+    <br><br><button id="sh">Home page save karein</button>
+  </div>
+</section>
+
+<section id="t-leads" style="display:none"><div class="box"><div class="row"><h3 style="margin:0" class="grow">📞 Leads (jinhone mobile number diya)</h3><button class="o" id="lx">⬇ CSV download</button></div><p class="sm">Jaise hi koi customer cart me sahi mobile number daalta hai, yaha aa jata hai. “Ordered” matlab usne order button dabaya.</p><div id="leads"></div></div></section>
+
+<section id="t-media" style="display:none">
+  <div class="box"><h3 style="margin-top:0">🎬 Videos</h3>
+    <p class="sm">YouTube ka link (youtube.com/watch?v=… ya youtu.be/…) ya seedha .mp4 link daalein.</p>
+    <div id="vids"></div>
+    <div class="row"><input class="grow" id="vt" placeholder="Video ka title"><input class="grow" id="vu" placeholder="https://youtube.com/watch?v=…"><button class="o" id="va">+ Jodein</button></div><br>
+    <button id="vs">Videos save karein</button>
+  </div>
+  <div class="box"><h3 style="margin-top:0">📰 Blog articles</h3>
+    <div id="blogs"></div>
+    <button class="o" id="ba">+ Naya article</button> <button id="bs">Blog save karein</button>
+  </div>
+</section>
+
+<section id="t-requests" style="display:none"><div class="box"><h3 style="margin-top:0">Customers ki custom requests</h3><div id="reqs"></div></div></section>
+
+<section id="t-seo" style="display:none">
+  <div class="box"><h3 style="margin-top:0">⚡ One-click Auto SEO</h3>
+    <p>Ek click me sab products ke liye SEO title, description aur keywords ban jate hain, saath me poori website ka SEO bhi. Sitemap aur robots.txt apne aap bante hain, aur har product ka Google ke liye alag page (<code>/p/ID</code>) aur product schema judta hai.</p>
+    <button id="seoall">⚡ Auto SEO: sab products</button> <button class="o" id="seofe">Sirf trending + featured products</button>
+    <div id="seores" class="msg ok" style="display:none;margin-top:10px"></div>
+    <p class="sm">Sitemap: <a href="/sitemap.xml" target="_blank">/sitemap.xml</a> · Robots: <a href="/robots.txt" target="_blank">/robots.txt</a>. Google Search Console me apni site jodkar sitemap ka link daalna na bhulein.</p>
+  </div>
+  <div class="box"><h3 style="margin-top:0">Poori website ka SEO</h3>
+    <label>Title</label><input id="wt" maxlength="70"><label>Description</label><textarea id="wd" rows="2" maxlength="170"></textarea><label>Keywords</label><input id="wk" maxlength="260">
+    <button id="ss">Save karein</button>
+  </div>
+  <div class="box"><h3 style="margin-top:0">Products ka SEO</h3><div class="scroll"><table><thead><tr><th>Product</th><th>SEO title</th><th>Description</th></tr></thead><tbody id="seotb"></tbody></table></div></div>
+</section>
+
+<section id="t-settings" style="display:none">
+  <div class="box"><h3 style="margin-top:0">Dukaan ki settings</h3>
+    <div class="g2"><div><label>Dukaan ka naam</label><input id="sn"></div><div><label>WhatsApp number (orders yahi aayenge)</label><input id="wa" placeholder="9876543210"></div></div>
+    <label>Offer percent (balloon/popup me "…% tak ki chhoot" dikhta hai)</label><input id="op" type="number" min="1" max="90"><label>YouTube channel ka link</label><input id="yt" placeholder="https://www.youtube.com/@..."><label>Offers (balloon me dikhte hain, har line ek offer, shuru me emoji rakhein)</label><textarea id="so" rows="4"></textarea>
+    <button id="sv">Save karein</button>
+  </div>
+  <div class="box"><h3 style="margin-top:0">Custom page ki gallery (aapke banaye mandir ki photos)</h3>
+    <p class="sm">Khali chhodne par sample drawings dikhte hain. Apni asli photos jodein.</p>
+    <div id="gal"></div>
+    <input id="gf" type="file" accept="image/*"><input id="gc" placeholder="Photo ka caption (jaise: Carved teak mandir, 24 inch)">
+    <button class="o" id="ga">+ Photo jodein</button> <button id="gs">Gallery save karein</button>
+  </div>
+  <div class="box"><h3 style="margin-top:0">Terms &amp; Conditions</h3>
+    <p class="sm">Har section ka heading aur text. Khali heading wala section hat jata hai.</p>
+    <div id="terms"></div>
+    <button class="o" id="at">+ Section jodein</button> <button id="ts">T&amp;C save karein</button>
+  </div>
+</section>
+</main>
+</div>
+
+<script>
+var T=sessionStorage.getItem('t')||'',D={products:[],cfg:{},requests:[]},HB=[],GAL=[],TERMS=[],VID=[],BLG=[];
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var CN={mandir:'Wooden Mandir',pooja:'Pooja Items',decor:'Home Decor',kitchen:'Kitchen',gifts:'Gifts',custom:'Custom'};
+function msg(t,bad){$('m').innerHTML='<div class="msg '+(bad?'er':'ok')+'">'+esc(t)+'</div>';window.scrollTo(0,0);setTimeout(function(){$('m').innerHTML=''},3500)}
+function api(m,u,b){
+  return fetch(u,{method:m,headers:{'Content-Type':'application/json',Authorization:'Bearer '+T},body:b?JSON.stringify(b):undefined})
+  .then(function(r){return r.json().catch(function(){return{}}).then(function(j){
+    if(r.status===401){out();throw new Error(j.error||'Login zaroori')}
+    if(!r.ok)throw new Error(j.error||'Error');return j})})}
+function fail(e){msg(e.message||'Kuch gadbad hui',1)}
+function show(){var on=!!T;$('login').style.display=on?'none':'';$('app').style.display=on?'':'none';if(on)load()}
+function out(){T='';sessionStorage.removeItem('t');show()}
+$('lg').onclick=function(){
+  fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('pw').value})})
+  .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error);return j})})
+  .then(function(j){T=j.token;sessionStorage.setItem('t',T);$('pw').value='';$('le').style.display='none';show()})
+  .catch(function(e){$('le').textContent=e.message;$('le').style.display=''})};
+$('pw').onkeydown=function(e){if(e.key==='Enter')$('lg').click()};
+$('lo').onclick=out;
+[].forEach.call(document.querySelectorAll('#tabs button'),function(b){b.onclick=function(){
+  [].forEach.call(document.querySelectorAll('#tabs button'),function(x){x.classList.toggle('on',x===b)});
+  ['products','home','leads','media','requests','seo','settings'].forEach(function(t){$('t-'+t).style.display=t===b.dataset.t?'':'none'})}});
+
+function load(){api('GET','/api/admin/data').then(function(d){D=d;HB=JSON.parse(JSON.stringify(d.cfg.home.blocks));GAL=JSON.parse(JSON.stringify(d.cfg.gallery||[]));TERMS=JSON.parse(JSON.stringify(d.cfg.terms||[]));VID=JSON.parse(JSON.stringify(d.cfg.videos||[]));BLG=JSON.parse(JSON.stringify(d.cfg.blog||[]));drawAll()}).catch(function(){})}
+function drawAll(){drawLeads();drawP();drawHome();drawMedia();drawReq();drawSeo();drawSet()}
+
+/* ---------- images ---------- */
+function shrink(file){return new Promise(function(ok,no){var im=new Image(),u=URL.createObjectURL(file);
+  im.onload=function(){var s=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.85))};
+  im.onerror=no;im.src=u})}
+function upload(file){return shrink(file).then(function(d){return api('POST','/api/upload',{data:d})}).then(function(j){return j.url})}
+
+/* ---------- products ---------- */
+function drawP(){
+  var q=$('q').value.toLowerCase(),L=D.products.filter(function(x){return x.n.toLowerCase().indexOf(q)>-1});
+  $('cnt').textContent=D.products.length;
+  $('tb').innerHTML=L.map(function(x){
+    var t=(x.trending?'<span class="tag">🔥</span>':'')+(x.featured?'<span class="tag">⭐</span>':'')+(x.noReturn?'<span class="tag">🚫 no refund</span>':'')+(x.madeToOrder?'<span class="tag">🛠️</span>':'')+(x.hidden?'<span class="tag">hidden</span>':'');
+    return '<tr><td><div class="th" style="'+(x.img?"background-image:url('"+esc(x.img)+"')":'')+'">'+(x.img?'':'🪵')+'</div></td><td>'+esc(x.n)+t+'</td><td>'+CN[x.c]+'</td><td>₹'+x.p+(x.from?'+':'')+'</td><td style="white-space:nowrap"><button class="o s" data-e="'+x.id+'">Edit</button> <button class="r s" data-d="'+x.id+'">Delete</button></td></tr>'}).join('');
+  [].forEach.call(document.querySelectorAll('[data-e]'),function(b){b.onclick=function(){edit(+b.dataset.e)}});
+  [].forEach.call(document.querySelectorAll('[data-d]'),function(b){b.onclick=function(){del(+b.dataset.d)}})}
+$('q').oninput=drawP;
+var CB={ftr:'trending',ffe:'featured',fnr:'noReturn',fmo:'madeToOrder',ffr:'from',fh:'hidden'};
+function reset(){$('fid').value='';['fn','fp','fd','fi','ff','st','sd','sk','c1s','c1p','c1u','c2s','c2p','c2u','c3s','c3p','c3u'].forEach(function(i){$(i).value=''});$('fc').value='mandir';Object.keys(CB).forEach(function(k){$(k).checked=false});$('ft').textContent='Naya product jodein'}
+function edit(id){var x=D.products.filter(function(p){return p.id===id})[0];if(!x)return;
+  $('fid').value=x.id;$('fn').value=x.n;$('fc').value=x.c;$('fp').value=x.p;$('fd').value=x.d;$('fi').value=x.img||'';
+  Object.keys(CB).forEach(function(k){$(k).checked=!!x[CB[k]]});
+  (x.cmp||[]).forEach(function(c,i){if(i<3){$('c'+(i+1)+'s').value=c.s;$('c'+(i+1)+'p').value=c.p;$('c'+(i+1)+'u').value=c.u||''}});var s=x.seo||{};$('st').value=s.t||'';$('sd').value=s.d||'';$('sk').value=s.k||'';
+  $('ft').textContent='Edit: '+x.n;[].forEach.call(document.querySelectorAll('#tabs button'),function(b){if(b.dataset.t==='products')b.click()});window.scrollTo(0,0)}
+function del(id){if(!confirm('Ye product hamesha ke liye hata dein?'))return;api('DELETE','/api/products/'+id).then(function(){msg('Product hata diya');load()}).catch(fail)}
+$('fr').onclick=reset;
+$('fs').onclick=function(){
+  var b={n:$('fn').value,c:$('fc').value,p:$('fp').value,d:$('fd').value,img:$('fi').value,seo:{t:$('st').value,d:$('sd').value,k:$('sk').value}},id=$('fid').value;
+  Object.keys(CB).forEach(function(k){b[CB[k]]=$(k).checked});b.cmp=[1,2,3].map(function(i){return{s:$('c'+i+'s').value,p:$('c'+i+'p').value,u:$('c'+i+'u').value}}).filter(function(c){return c.s&&c.p});
+  api(id?'PUT':'POST',id?'/api/products/'+id:'/api/products',b).then(function(){msg(id?'Product update ho gaya':'Product jud gaya');reset();load()}).catch(fail)};
+$('ff').onchange=function(){var f=this.files[0];if(!f)return;upload(f).then(function(u){$('fi').value=u;msg('Photo upload ho gayi, ab Save karein')}).catch(fail)};
+
+/* ---------- home page ---------- */
+var BN={trending:'🔥 Trending slider',featured:'⭐ Featured products',custom:'✨ Custom order (highlight)',video:'🎬 Videos',blog:'📰 Blog articles',banner:'🖼️ Banner',text:'📝 Text'};
+function drawHome(){
+  var h=D.cfg.home.hero;$('hh').value=h.title;$('hs').value=h.sub;$('hb1').value=h.b1;$('hb2').value=h.b2;
+  $('blocks').innerHTML=HB.map(function(b,i){
+    var ex=(b.type==='banner'||b.type==='text')?'<label>Text</label><textarea data-f="text" data-i="'+i+'" rows="2">'+esc(b.text)+'</textarea>'+(b.type==='banner'?'<div class="row"><div class="grow"><label>Photo (upload)</label><input type="file" accept="image/*" data-up="'+i+'"></div><div class="grow"><label>Photo link</label><input data-f="img" data-i="'+i+'" value="'+esc(b.img)+'"></div></div><div class="row"><div class="grow"><label>Button ka text</label><input data-f="btn" data-i="'+i+'" value="'+esc(b.btn)+'"></div><div class="grow"><label>Button link (#custom, #shipping ya https://…)</label><input data-f="link" data-i="'+i+'" value="'+esc(b.link)+'"></div></div>':''):'';
+    return '<div class="blk"><div class="row"><label style="color:#2b1d12"><input type="checkbox" style="width:auto;margin:0 6px 0 0" data-f="on" data-i="'+i+'"'+(b.on?' checked':'')+'>'+BN[b.type]+'</label><span class="grow"></span><button class="o s" data-mv="-1" data-i="'+i+'">↑</button><button class="o s" data-mv="1" data-i="'+i+'">↓</button>'+((b.type==='banner'||b.type==='text')?'<button class="r s" data-rm="'+i+'">Hatayein</button>':'')+'</div><label>Section ka heading</label><input data-f="title" data-i="'+i+'" value="'+esc(b.title)+'">'+ex+'</div>'}).join('');
+  [].forEach.call(document.querySelectorAll('#blocks [data-f]'),function(e){e.oninput=e.onchange=function(){HB[+e.dataset.i][e.dataset.f]=e.type==='checkbox'?e.checked:e.value}});
+  [].forEach.call(document.querySelectorAll('#blocks [data-mv]'),function(e){e.onclick=function(){var i=+e.dataset.i,j=i+ +e.dataset.mv;if(j<0||j>=HB.length)return;var t=HB[i];HB[i]=HB[j];HB[j]=t;drawHome()}});
+  [].forEach.call(document.querySelectorAll('#blocks [data-rm]'),function(e){e.onclick=function(){HB.splice(+e.dataset.rm,1);drawHome()}});
+  [].forEach.call(document.querySelectorAll('#blocks [data-up]'),function(e){e.onchange=function(){var f=this.files[0],i=+e.dataset.up;if(f)upload(f).then(function(u){HB[i].img=u;drawHome();msg('Photo upload ho gayi, Home page save karein')}).catch(fail)}})}
+$('addb').onclick=function(){HB.push({id:'b-'+Date.now(),type:'banner',on:true,title:'Naya banner',text:'',img:'',btn:'',link:''});drawHome()};
+$('addt').onclick=function(){HB.push({id:'b-'+Date.now(),type:'text',on:true,title:'Naya section',text:'',img:'',btn:'',link:''});drawHome()};
+$('sh').onclick=function(){api('PUT','/api/settings',{home:{hero:{title:$('hh').value,sub:$('hs').value,b1:$('hb1').value,b2:$('hb2').value},blocks:HB}}).then(function(){msg('Home page save ho gaya');load()}).catch(fail)};
+
+/* ---------- videos & blog ---------- */
+function drawMedia(){
+  $('vids').innerHTML=VID.length?VID.map(function(v,i){return '<div class="row" style="margin-bottom:6px"><b class="grow">'+esc(v.t)+'</b><span class="sm grow">'+esc(v.u)+'</span><button class="r s" data-vr="'+i+'">Hatayein</button></div>'}).join(''):'<p class="sm">Abhi koi video nahi.</p>';
+  [].forEach.call(document.querySelectorAll('[data-vr]'),function(e){e.onclick=function(){VID.splice(+e.dataset.vr,1);drawMedia()}});
+  $('blogs').innerHTML=BLG.map(function(p,i){return '<div class="blk"><div class="row"><label style="color:#2b1d12"><input type="checkbox" style="width:auto;margin:0 6px 0 0" data-bf="on" data-bi="'+i+'"'+(p.on?' checked':'')+'>Published</label><span class="grow"></span><button class="r s" data-br="'+i+'">Hatayein</button></div><label>Title</label><input data-bf="t" data-bi="'+i+'" value="'+esc(p.t)+'"><label>Chhota summary</label><input data-bf="d" data-bi="'+i+'" value="'+esc(p.d)+'"><label>Poora article (paragraphs ke beech khali line)</label><textarea rows="6" data-bf="x" data-bi="'+i+'">'+esc(p.x)+'</textarea><div class="row"><div class="grow"><label>Photo upload</label><input type="file" accept="image/*" data-bu="'+i+'"></div><div class="grow"><label>Photo link</label><input data-bf="img" data-bi="'+i+'" value="'+esc(p.img)+'"></div></div></div>'}).join('');
+  [].forEach.call(document.querySelectorAll('[data-bf]'),function(e){e.oninput=e.onchange=function(){BLG[+e.dataset.bi][e.dataset.bf]=e.type==='checkbox'?e.checked:e.value}});
+  [].forEach.call(document.querySelectorAll('[data-br]'),function(e){e.onclick=function(){if(confirm('Ye article hata dein?')){BLG.splice(+e.dataset.br,1);drawMedia()}}});
+  [].forEach.call(document.querySelectorAll('[data-bu]'),function(e){e.onchange=function(){var f=this.files[0],i=+e.dataset.bu;if(f)upload(f).then(function(u){BLG[i].img=u;drawMedia();msg('Photo upload ho gayi, Blog save karein')}).catch(fail)}})}
+$('va').onclick=function(){if(!$('vu').value.trim()){msg('Video ka link daalein',1);return}VID.push({t:$('vt').value||'Video',u:$('vu').value.trim()});$('vt').value='';$('vu').value='';drawMedia()};
+$('vs').onclick=function(){api('PUT','/api/settings',{videos:VID}).then(function(){msg('Videos save ho gaye');load()}).catch(fail)};
+$('ba').onclick=function(){BLG.unshift({id:0,on:true,at:Date.now(),t:'Naya article',d:'',x:'',img:''});drawMedia()};
+$('bs').onclick=function(){api('PUT','/api/settings',{blog:BLG}).then(function(){msg('Blog save ho gaya');load()}).catch(fail)};
+
+/* ---------- leads ---------- */
+function drawLeads(){var L=D.leads||[],n=L.filter(function(l){return l.status==='new'}).length;$('lc').textContent=n?'('+n+')':'';
+  $('leads').innerHTML=L.length?'<div class="scroll"><table><thead><tr><th>Time</th><th>Customer</th><th>Mobile</th><th>City</th><th>Cart</th><th>Stage</th><th></th></tr></thead><tbody>'+L.map(function(l){
+    var wa='https://wa.me/'+l.phone+'?text='+encodeURIComponent('Namaste'+(l.name?' '+l.name:'')+', aapne hamari website par mandir dekhe the. Kya main aapki madad kar sakta hu?');
+    var st=function(v,t){return '<option value="'+v+'"'+(l.status===v?' selected':'')+'>'+t+'</option>'};
+    return '<tr><td class="sm">'+new Date(l.upd||l.at).toLocaleString()+'</td><td>'+esc(l.name||'—')+'</td><td>+'+esc(l.phone)+'<br><span class="sm">'+(l.country==='IN'?'India':'Other')+' · '+esc(l.src||'cart')+'</span></td><td>'+esc(l.city||'—')+'<br><span class="sm">'+esc(l.pin||'')+'</span></td><td class="sm">'+(l.items||[]).map(function(i){return esc(i.n)+' ×'+i.q+(i.o?' <i>('+esc(i.o)+')</i>':'')}).join('<br>')+'<br><b>₹'+(l.total||0)+'</b></td><td>'+(l.stage==='ordered'?'<span class="tag" style="background:#e3f4e6">✅ Ordered</span>':'<span class="tag">🛒 Cart</span>')+'<br><select data-ls="'+l.id+'" style="width:auto;margin:4px 0 0">'+st('new','🆕 New')+st('contacted','📞 Contacted')+st('done','✅ Done')+'</select></td><td style="white-space:nowrap"><a href="'+wa+'" target="_blank"><button class="s" style="background:#25a244">💬</button></a> <button class="r s" data-ld="'+l.id+'">✕</button></td></tr>'}).join('')+'</tbody></table></div>':'<p>Abhi koi lead nahi aayi.</p>';
+  [].forEach.call(document.querySelectorAll('[data-ls]'),function(e){e.onchange=function(){api('PUT','/api/leads/'+e.dataset.ls,{status:e.value}).then(load).catch(fail)}});
+  [].forEach.call(document.querySelectorAll('[data-ld]'),function(e){e.onclick=function(){if(confirm('Ye lead hata dein?'))api('DELETE','/api/leads/'+e.dataset.ld).then(load).catch(fail)}})}
+$('lx').onclick=function(){var rows=[['Time','Name','Phone','Country','City','Pincode','Address','Items','Total','Stage','Status']].concat((D.leads||[]).map(function(l){return [new Date(l.upd||l.at).toLocaleString(),l.name,'+'+l.phone,l.country,l.city,l.pin,l.address,(l.items||[]).map(function(i){return i.n+' x'+i.q}).join('; '),l.total,l.stage,l.status]}));
+  var csv=rows.map(function(r){return r.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');
+  var x=document.createElement('a');x.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));x.download='leads.csv';x.click()};
+
+/* ---------- requests ---------- */
+function drawReq(){
+  var n=D.requests.filter(function(r){return r.status==='new'}).length;$('rc').textContent=n?'('+n+')':'';
+  $('reqs').innerHTML=D.requests.length?D.requests.map(function(r){
+    var wa='https://wa.me/'+r.phone.replace(/\D/g,'')+'?text='+encodeURIComponent('Namaste '+r.name+', aapki custom mandir request (Ref #'+r.id+') ke baare me baat karni thi.');
+    return '<div class="req"><div class="im" style="'+(r.img?"background-image:url('"+esc(r.img)+"')":'')+'">'+(r.img?'':'<span class="sm" style="padding:6px;display:block">no photo</span>')+'</div><div class="grow"><b>#'+r.id+' · '+esc(r.name)+'</b> <span class="sm">'+new Date(r.at).toLocaleString()+'</span><br>📞 '+esc(r.phone)+'<br><span class="sm">'+esc(r.size)+' · '+esc(r.wood)+'</span><p style="margin:6px 0;white-space:pre-wrap">'+esc(r.note)+'</p><div class="row"><select data-rs="'+r.id+'" style="width:auto;margin:0"><option value="new"'+(r.status==='new'?' selected':'')+'>🆕 New</option><option value="contacted"'+(r.status==='contacted'?' selected':'')+'>📞 Contacted</option><option value="done"'+(r.status==='done'?' selected':'')+'>✅ Done</option></select><a href="'+wa+'" target="_blank"><button class="s" style="background:#25a244">💬 WhatsApp</button></a>'+(r.img?'<a href="'+esc(r.img)+'" target="_blank"><button class="o s">Photo badi dekhein</button></a>':'')+'<button class="r s" data-rd="'+r.id+'">Delete</button></div></div></div>'}).join(''):'<p>Abhi koi request nahi aayi.</p>';
+  [].forEach.call(document.querySelectorAll('[data-rs]'),function(e){e.onchange=function(){api('PUT','/api/requests/'+e.dataset.rs,{status:e.value}).then(load).catch(fail)}});
+  [].forEach.call(document.querySelectorAll('[data-rd]'),function(e){e.onclick=function(){if(confirm('Ye request hata dein?'))api('DELETE','/api/requests/'+e.dataset.rd).then(load).catch(fail)}})}
+
+/* ---------- SEO ---------- */
+function drawSeo(){var s=D.cfg.seo||{};$('wt').value=s.title||'';$('wd').value=s.desc||'';$('wk').value=s.keywords||'';
+  $('seotb').innerHTML=D.products.map(function(x){var q=x.seo||{};return '<tr><td>'+esc(x.n)+'</td><td>'+(esc(q.t)||'<span class="sm">— nahi —</span>')+'</td><td class="sm">'+esc(q.d||'')+'</td></tr>'}).join('')}
+function auto(scope){api('POST','/api/seo/auto',{scope:scope}).then(function(j){var e=$('seores');e.style.display='';e.textContent='✅ '+j.n+' products ka SEO ban gaya, aur poori website ka SEO bhi.';load()}).catch(fail)}
+$('seoall').onclick=function(){auto('all')};$('seofe').onclick=function(){auto('featured')};
+$('ss').onclick=function(){api('PUT','/api/settings',{seo:{title:$('wt').value,desc:$('wd').value,keywords:$('wk').value}}).then(function(){msg('Website SEO save ho gaya');load()}).catch(fail)};
+
+/* ---------- settings ---------- */
+function drawSet(){$('sn').value=D.cfg.shop;$('wa').value=D.cfg.wa;$('so').value=(D.cfg.offers||[]).join('\n');$('yt').value=D.cfg.yt||'';$('op').value=D.cfg.offerPct||10;drawGal();drawTerms()}
+$('sv').onclick=function(){api('PUT','/api/settings',{shop:$('sn').value,wa:$('wa').value,offers:$('so').value.split('\n'),yt:$('yt').value,offerPct:$('op').value}).then(function(){msg('Settings save ho gayi');load()}).catch(fail)};
+function drawGal(){$('gal').innerHTML=GAL.map(function(g,i){return '<div class="row" style="margin-bottom:6px"><div class="th" style="background-image:url(\''+esc(g.img)+'\')"></div><span class="grow">'+esc(g.cap)+'</span><button class="r s" data-gr="'+i+'">Hatayein</button></div>'}).join('');
+  [].forEach.call(document.querySelectorAll('[data-gr]'),function(e){e.onclick=function(){GAL.splice(+e.dataset.gr,1);drawGal()}})}
+$('ga').onclick=function(){var f=$('gf').files[0];if(!f){msg('Pehle photo chunein',1);return}upload(f).then(function(u){GAL.push({img:u,cap:$('gc').value});$('gf').value='';$('gc').value='';drawGal()}).catch(fail)};
+$('gs').onclick=function(){api('PUT','/api/settings',{gallery:GAL}).then(function(){msg('Gallery save ho gayi');load()}).catch(fail)};
+function drawTerms(){$('terms').innerHTML=TERMS.map(function(t,i){return '<div class="blk"><label>Heading</label><input data-th="'+i+'" value="'+esc(t.h)+'"><label>Text</label><textarea data-tt="'+i+'" rows="3">'+esc(t.t)+'</textarea></div>'}).join('');
+  [].forEach.call(document.querySelectorAll('[data-th]'),function(e){e.oninput=function(){TERMS[+e.dataset.th].h=e.value}});
+  [].forEach.call(document.querySelectorAll('[data-tt]'),function(e){e.oninput=function(){TERMS[+e.dataset.tt].t=e.value}})}
+$('at').onclick=function(){TERMS.push({h:'Naya section',t:''});drawTerms()};
+$('ts').onclick=function(){api('PUT','/api/settings',{terms:TERMS}).then(function(){msg('T&C save ho gaya');load()}).catch(fail)};
+show();
+</script>
+</body>
+</html>
